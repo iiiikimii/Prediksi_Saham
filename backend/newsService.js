@@ -12,9 +12,9 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const NEWS_FALLBACK_FILE = path.join(DATA_DIR, 'news_fallback.json');
 
-// In-memory cache with 60 seconds TTL per query key
+// In-memory cache with 45 seconds TTL per query key for real-time freshness
 const newsCache = new Map();
-const CACHE_TTL_MS = 60 * 1000;
+const CACHE_TTL_MS = 45 * 1000;
 
 // Sentiment Lexicon for Indonesian Financial Markets
 const BULLISH_WORDS = [
@@ -131,7 +131,13 @@ async function fetchRssNews(query, categoryTag = 'idx', maxItems = 10) {
             const pubDateRaw = (raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '';
             const sourceRaw = (raw.match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || 'Media Keuangan';
 
-            const cleanTitle = cleanText(titleRaw);
+            const rawTitle = cleanText(titleRaw);
+            const sourceClean = cleanText(sourceRaw);
+            // Strip redundant trailing " - Source" from Google News RSS titles
+            const suffix = ` - ${sourceClean}`;
+            const cleanTitle = sourceClean && rawTitle.endsWith(suffix)
+                ? rawTitle.slice(0, -suffix.length).trim()
+                : rawTitle;
             if (!cleanTitle || cleanTitle.toLowerCase() === 'google berita') continue;
 
             const { sentiment, label } = evaluateSentiment(cleanTitle);
@@ -146,12 +152,15 @@ async function fetchRssNews(query, categoryTag = 'idx', maxItems = 10) {
                 }
             }
 
+            const pubMs = pubDateRaw ? Date.parse(pubDateRaw) : 0;
+
             items.push({
                 id: Buffer.from(cleanTitle.slice(0, 45)).toString('base64').replace(/[^a-zA-Z0-9]/g, ''),
                 title: cleanTitle,
                 url: cleanText(linkRaw),
-                source: cleanText(sourceRaw),
+                source: sourceClean || 'Media Keuangan',
                 pub_date: pubDateRaw,
+                pub_ts: isNaN(pubMs) ? 0 : pubMs,
                 time_ago: formatTimeAgo(pubDateRaw),
                 category: categoryTag,
                 sentiment: sentiment,
@@ -160,6 +169,9 @@ async function fetchRssNews(query, categoryTag = 'idx', maxItems = 10) {
                 related_sector: detectedTicker && TICKER_TO_SECTOR[detectedTicker] ? TICKER_TO_SECTOR[detectedTicker] : null
             });
         }
+
+        // Sort newest first so breaking headlines always rank highest
+        items.sort((a, b) => (b.pub_ts || 0) - (a.pub_ts || 0));
 
         return items;
     } catch (err) {
@@ -245,7 +257,7 @@ function getFallbackNews() {
             time_ago: '30 menit yang lalu',
             category: 'macro',
             sentiment: 'neutral',
-            sentiment_label: '⚪ Netral / Konsolidasi',
+            sentiment_label: 'Netral / Konsolidasi',
             related_ticker: 'IHSG',
             related_sector: 'Ekonomi Makro'
         },
@@ -284,7 +296,7 @@ function getFallbackNews() {
             time_ago: '3 jam yang lalu',
             category: 'macro',
             sentiment: 'neutral',
-            sentiment_label: '⚪ Netral / Konsolidasi',
+            sentiment_label: 'Netral / Konsolidasi',
             related_ticker: 'IHSG',
             related_sector: 'Ekonomi Makro'
         },
@@ -325,7 +337,7 @@ function getFallbackNews() {
             time_ago: '2 jam yang lalu',
             category: 'idx',
             sentiment: 'neutral',
-            sentiment_label: '⚪ Netral / Konsolidasi',
+            sentiment_label: 'Netral / Konsolidasi',
             related_ticker: 'IHSG',
             related_sector: 'Indeks Komposit BEI'
         },

@@ -7,15 +7,16 @@
 
 const fs = require('fs');
 const path = require('path');
+const { interpretRSI, buildRealTimeAnalysis } = require('./quantEngine');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const IHSG_FALLBACK_FILE = path.join(DATA_DIR, 'ihsg_daily.json');
 
-// In-memory cache with 60s TTL
+// In-memory cache with 30s TTL for real-time updates
 let ihsgMemoryCache = null;
 let lastCacheTime = 0;
-const CACHE_TTL_MS = 60 * 1000;
+const CACHE_TTL_MS = 30 * 1000;
 
 /**
  * Calculate Exponential Moving Average
@@ -254,6 +255,19 @@ async function buildIhsgData(forceRefresh = false) {
         const lastDate = latestBar.date || new Date().toISOString().split('T')[0];
         const forecastTraj = generateIhsgTrajectory(liveClose, projectedReturn, lastDate);
 
+        // Compute real-time analysis & worth_buying assessment for IHSG
+        const ihsgQuant = buildRealTimeAnalysis({
+            ticker: 'IHSG',
+            sektor: 'Indeks Komposit BEI',
+            isIndex: true,
+            liveClose,
+            prevClose,
+            dayHigh: Number((meta.regularMarketDayHigh || liveClose).toFixed(2)),
+            dayLow: Number((meta.regularMarketDayLow || liveClose).toFixed(2)),
+            dailyBars: enrichedBars,
+            intradayBars: []
+        });
+
         // Multi data representation matching emiten schema
         const multiData = {
             Kode: 'IHSG',
@@ -294,9 +308,11 @@ async function buildIhsgData(forceRefresh = false) {
 
         const indicators = {
             rsi_14: rsi,
-            rsi_status: rsi < 35 ? 'Oversold (Area Murah)' : (rsi > 70 ? 'Overbought (Area Jenuh)' : 'Netral / Konsolidasi Sehat'),
+            rsi_5m: rsi,
+            rsi_status: interpretRSI(rsi).label,
             macd_status: macd > macdSig ? 'Bullish Momentum' : 'Bearish / Melambat',
             trend_ema: liveClose >= ema20 ? 'Uptrend di atas EMA 20' : 'Downtrend di bawah EMA 20',
+            vwap_status: 'Indeks Acuan Pasar (BEI)',
             volume_surge: volRatio > 1.2,
             vol_ratio: volRatio
         };
@@ -318,8 +334,12 @@ async function buildIhsgData(forceRefresh = false) {
             scalp_data: scalpData,
             confluence_score: confluence,
             indicators: indicators,
+            worth_buying: ihsgQuant.worth_buying,
             history: enrichedBars.slice(-60),
             forecast_trajectory: forecastTraj,
+            forecast_weekly: forecastTraj.slice(0, 7),
+            forecast_scalp: ihsgQuant.forecast_scalp,
+            is_live: true,
             as_of: new Date().toLocaleString('id-ID', { timeZone: 'Asia/Jakarta' }) + " WIB",
             updated_at: new Date().toISOString()
         };

@@ -10,7 +10,12 @@ const {
     SEKTOR_SAHAM,
     TICKER_TO_SECTOR
 } = require('./dataService');
-const { fetchLiveStock } = require('./yahooService');
+const {
+    fetchLiveStock,
+    fetchLiveEnrichedStock,
+    fetchLiveScalpingRadar,
+    getCachedLiveSnapshot
+} = require('./yahooService');
 const { runDailyUpdate } = require('./cronUpdater');
 const { buildIhsgData, fetchLiveIhsg, getIhsgSummary } = require('./ihsgService');
 const { getMarketNews, getTickerAnalysisNews } = require('./newsService');
@@ -155,9 +160,12 @@ app.get('/api/stocks', (req, res) => {
     res.json({ count: stocks.length, stocks });
 });
 
-// 4. Multi-Hari Predictions (1-31 Days) with filters
+// 4. Multi-Hari Predictions (1-31 Days) with filters + live cache overlay
 app.get('/api/predictions/multihari', (req, res) => {
-    let records = getMultiHariRecords();
+    let records = getMultiHariRecords().map(r => {
+        const live = getCachedLiveSnapshot(r.Kode);
+        return live && live.multi_data ? { ...r, ...live.multi_data, is_live: live.is_live } : r;
+    });
     const { sektor, sinyal, search, sort_by, order } = req.query;
 
     if (sektor && sektor.toUpperCase() !== 'ALL') {
@@ -192,9 +200,12 @@ app.get('/api/predictions/multihari', (req, res) => {
     });
 });
 
-// 5. Scalping Predictions (+5m to +60m)
+// 5. Scalping Predictions (+5m to +60m) + live cache overlay
 app.get('/api/predictions/scalping', (req, res) => {
-    let records = getScalpingRecords();
+    let records = getScalpingRecords().map(r => {
+        const live = getCachedLiveSnapshot(r.Kode);
+        return live && live.scalp_data ? { ...r, ...live.scalp_data, is_live: live.is_live } : r;
+    });
     const { sektor, sinyal, search, sort_by, order } = req.query;
 
     if (sektor && sektor.toUpperCase() !== 'ALL') {
@@ -229,14 +240,15 @@ app.get('/api/predictions/scalping', (req, res) => {
     });
 });
 
-// 6. Deep Single Stock Details & Interactive Trajectory (Supports 167 Emiten + IHSG ^JKSE)
+// 6. Deep Single Stock Details & Interactive Trajectory (Real-time Yahoo Finance + Worth-Buying Evaluator)
 app.get('/api/stock/:ticker', async (req, res) => {
     const rawTicker = (req.params.ticker || '').toUpperCase();
 
     // Dedicated IHSG Composite Index Handler
     if (rawTicker === 'IHSG' || rawTicker === '^JKSE' || rawTicker === '%5EJKSE') {
         try {
-            const ihsgData = await buildIhsgData();
+            const forceRefresh = req.query.refresh === 'true';
+            const ihsgData = await buildIhsgData(forceRefresh);
             return res.json(ihsgData);
         } catch (err) {
             return res.status(500).json({ error: 'Failed to retrieve IHSG data: ' + err.message });
@@ -250,95 +262,78 @@ app.get('/api/stock/:ticker', async (req, res) => {
         return res.status(404).json({ error: `Ticker ${ticker} not found in 167 IDX universe` });
     }
 
-    const multiRecords = getMultiHariRecords();
-    let multiData = multiRecords.find(r => r.Kode === ticker);
+    try {
+        const forceRefresh = req.query.refresh === 'true';
+        const livePayload = await fetchLiveEnrichedStock(ticker, forceRefresh);
+        return res.json(livePayload);
+    } catch (err) {
+        console.warn(`[WARN] Live stock detail fallback for ${ticker}:`, err.message);
 
-    const scalpRecords = getScalpingRecords();
-    let scalpData = scalpRecords.find(r => r.Kode === ticker);
+        const multiRecords = getMultiHariRecords();
+        let multiData = multiRecords.find(r => r.Kode === ticker);
+        const scalpRecords = getScalpingRecords();
+        let scalpData = scalpRecords.find(r => r.Kode === ticker);
+        const history = getStockDailyHistory(sektor, ticker);
+        const recentHistory = history.slice(-60);
+        const latestBar = history.length ? history[history.length - 1] : { close: 1000 };
+        const closeLast = Number((multiData && multiData.Close_Terakhir) || latestBar.close || 1000);
 
-    const history = getStockDailyHistory(sektor, ticker);
-    const recentHistory = history.slice(-60);
+        if (!multiData) {
+            const tp = Math.round(closeLast * 1.08);
+            const sl = Math.round(closeLast * 0.95);
+            multiData = {
+                Kode: ticker, Sektor: sektor, Close_Terakhir: closeLast,
+                'H+1': Math.round(closeLast * 1.01), 'H+7': Math.round(closeLast * 1.03),
+                'H+14': Math.round(closeLast * 1.05), 'H+21': Math.round(closeLast * 1.06),
+                'H+30': Math.round(closeLast * 1.07), 'H+31': tp,
+                'Potensi_H+31(%)': 8.0, Sinyal_Swing: 'BUY',
+                Target_Price: tp, Stop_Loss: sl, RRR: 1.60
+            };
+        }
+        if (!scalpData) {
+            scalpData = {
+                Kode: ticker, Sektor: sektor, Last_Close: closeLast,
+                '+5m': Math.round(closeLast * 1.002), '+15m': Math.round(closeLast * 1.006),
+                '+30m': Math.round(closeLast * 1.01), '+60m': Math.round(closeLast * 1.015),
+                'Net_Gain_60m(%)': 1.1, Volume_Status: 'NORMAL', Sinyal_Scalp: 'BUY',
+                TP_Scalp: Math.round(closeLast * 1.015), SL_Scalp: Math.round(closeLast * 0.99), 'MAPE_60m(%)': 1.5
+            };
+        }
 
-    const latestBar = history.length ? history[history.length - 1] : { close: 1000 };
-    const closeLast = Number((multiData && multiData.Close_Terakhir) || latestBar.close || 1000);
+        const lastDate = recentHistory.length ? recentHistory[recentHistory.length - 1].date : null;
+        const forecastTrajectory = interpolateForecast(closeLast, multiData, lastDate);
 
-    // Guaranteed fallback values if multiData or scalpData missing
-    if (!multiData) {
-        const tp = Math.round(closeLast * 1.08);
-        const sl = Math.round(closeLast * 0.95);
-        multiData = {
-            Kode: ticker,
-            Sektor: sektor,
-            Close_Terakhir: closeLast,
-            'H+1': Math.round(closeLast * 1.01),
-            'H+7': Math.round(closeLast * 1.03),
-            'H+14': Math.round(closeLast * 1.05),
-            'H+21': Math.round(closeLast * 1.06),
-            'H+30': Math.round(closeLast * 1.07),
-            'H+31': tp,
-            'Potensi_H+31(%)': 8.0,
-            Sinyal_Swing: 'BUY',
-            Target_Price: tp,
-            Stop_Loss: sl,
-            RRR: 1.60
-        };
+        res.json({
+            kode: ticker,
+            sektor: sektor,
+            multi_data: multiData,
+            scalp_data: scalpData,
+            confluence_score: 55,
+            indicators: {
+                rsi_14: latestBar.rsi_14 || 50,
+                rsi_5m: latestBar.rsi_14 || 50,
+                rsi_status: 'Netral / Konsolidasi',
+                macd_status: 'Neutral',
+                trend_ema: 'Consolidating',
+                volume_surge: false,
+                vol_ratio: latestBar.vol_ratio || 1.0
+            },
+            history: recentHistory,
+            forecast_trajectory: forecastTrajectory,
+            fallback_mode: true
+        });
     }
+});
 
-    if (!scalpData) {
-        scalpData = {
-            Kode: ticker,
-            Sektor: sektor,
-            Last_Close: closeLast,
-            '+5m': Math.round(closeLast * 1.002),
-            '+15m': Math.round(closeLast * 1.006),
-            '+30m': Math.round(closeLast * 1.01),
-            '+60m': Math.round(closeLast * 1.015),
-            'Net_Gain_60m(%)': 1.1,
-            Volume_Status: 'NORMAL',
-            Sinyal_Scalp: 'BUY',
-            TP_Scalp: Math.round(closeLast * 1.015),
-            SL_Scalp: Math.round(closeLast * 0.99),
-            'MAPE_60m(%)': 1.5
-        };
+// 6b. Real-Time Scalping & Worth-Buying Radar (Top 20 Liquid IDX Stocks)
+app.get('/api/radar/scalping', async (req, res) => {
+    try {
+        const forceRefresh = req.query.refresh === 'true';
+        const radar = await fetchLiveScalpingRadar(forceRefresh);
+        res.json(radar);
+    } catch (err) {
+        res.status(500).json({ error: 'Failed to scan live scalping radar: ' + err.message });
     }
-
-    // Compute Confluence Score (0 - 100)
-    let confluenceScore = 50;
-    const rsi = latestBar.rsi_14 || 50;
-    const macd = latestBar.macd || 0;
-    const macdSig = latestBar.macd_signal || 0;
-    const volRatio = latestBar.vol_ratio || 1.0;
-    const ema20 = latestBar.ema_20 || closeLast;
-
-    if (rsi < 45) confluenceScore += 15;
-    else if (rsi > 70) confluenceScore -= 15;
-    if (macd > macdSig) confluenceScore += 15;
-    if (closeLast > ema20) confluenceScore += 10;
-    if (volRatio > 1.3) confluenceScore += 10;
-    confluenceScore = Math.max(5, Math.min(98, confluenceScore));
-
-    const indicators = {
-        rsi_14: rsi,
-        rsi_status: rsi < 35 ? 'Oversold (Bargain)' : (rsi > 70 ? 'Overbought' : 'Neutral / Healthy'),
-        macd_status: macd > macdSig ? 'Bullish Crossover' : 'Bearish / Neutral',
-        trend_ema: closeLast > ema20 ? 'Uptrend' : 'Downtrend / Consolidating',
-        volume_surge: volRatio > 1.3,
-        vol_ratio: volRatio
-    };
-
-    const lastDate = recentHistory.length ? recentHistory[recentHistory.length - 1].date : null;
-    const forecastTrajectory = interpolateForecast(closeLast, multiData, lastDate);
-
-    res.json({
-        kode: ticker,
-        sektor: sektor,
-        multi_data: multiData,
-        scalp_data: scalpData,
-        confluence_score: confluenceScore,
-        indicators: indicators,
-        history: recentHistory,
-        forecast_trajectory: forecastTrajectory
-    });
 });
 
 // 7. Real-time Live On-Demand Forecast (Pure JavaScript Yahoo Finance)

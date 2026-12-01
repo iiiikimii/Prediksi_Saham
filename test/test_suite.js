@@ -19,6 +19,11 @@ const {
     TICKER_TO_SECTOR
 } = require('../backend/dataService');
 const { fetchLiveStock } = require('../backend/yahooService');
+const {
+    roundToIdxTick,
+    calcNetGainPct,
+    interpretRSI
+} = require('../backend/quantEngine');
 
 let server;
 let baseUrl = '';
@@ -142,6 +147,23 @@ async function runTestSuite() {
         assert.strictEqual(traj.length, 31, 'Trajectory must have 31 points (H+1 to H+31)');
         assert(traj[0].projected_price > 0, 'H+1 price must be > 0');
         assert(traj[30].projected_price > 0, 'H+31 price must be > 0');
+    });
+
+    await test('QuantEngine respects BEI tick sizes, RSI zones, and 0.40% broker fee net profit', () => {
+        assert.strictEqual(roundToIdxTick(143.4), 143, '<200 tick is 1');
+        assert.strictEqual(roundToIdxTick(317), 318, '200-500 tick is 2');
+        assert.strictEqual(roundToIdxTick(1243), 1245, '500-2000 tick is 5');
+        assert.strictEqual(roundToIdxTick(3456), 3460, '2000-5000 tick is 10');
+        assert.strictEqual(roundToIdxTick(6064), 6075, '>=5000 tick is 25');
+
+        const smallGain = calcNetGainPct(1000, 1003); // +0.30% gross < 0.40% fee -> net negative!
+        assert(smallGain < 0, '+0.30% gross must result in net loss after 0.40% fee');
+        const goodScalp = calcNetGainPct(1000, 1020); // +2.00% gross -> ~+1.59% net
+        assert(goodScalp > 1.5 && goodScalp < 1.7, '+2.00% gross must net ~1.59%');
+
+        assert.strictEqual(interpretRSI(25).zone, 'oversold');
+        assert.strictEqual(interpretRSI(45).zone, 'healthy');
+        assert.strictEqual(interpretRSI(75).zone, 'overbought');
     });
 
     // =========================================================================
@@ -330,6 +352,25 @@ async function runTestSuite() {
         assert(Array.isArray(tickerNews.body.data));
     });
 
+    await test('GET /api/stock/BBCA includes worth_buying evaluation, 3 horizons, and intraday data', async () => {
+        const res = await request('/api/stock/BBCA');
+        assert.strictEqual(res.status, 200);
+        const d = res.body;
+        assert(d.worth_buying && d.worth_buying.verdict, 'Must include worth_buying verdict');
+        assert(Array.isArray(d.worth_buying.checks) && d.worth_buying.checks.length >= 4, 'Must have transparent checks');
+        assert(d.worth_buying.horizons?.daily && d.worth_buying.horizons?.weekly && d.worth_buying.horizons?.monthly, 'Must have 3 horizons');
+        assert(d.worth_buying.rsi_guide && d.worth_buying.rsi_guide.zone, 'Must include beginner RSI guide');
+    });
+
+    await test('GET /api/radar/scalping returns live evaluated liquid stocks across horizons', async () => {
+        const res = await request('/api/radar/scalping');
+        assert.strictEqual(res.status, 200);
+        assert.strictEqual(res.body.status, 'success');
+        assert(Array.isArray(res.body.items) && res.body.items.length >= 10, 'Radar should return >= 10 stocks');
+        const first = res.body.items[0];
+        assert(first.kode && first.verdict && first.daily && first.weekly && first.monthly, 'Radar item must include all 3 horizons');
+    });
+
     // =========================================================================
     // 4. FRONTEND BUILD & ASSET INTEGRITY
     // =========================================================================
@@ -352,6 +393,10 @@ async function runTestSuite() {
         assert(html.includes('id="inspectorSearch"'), 'index.html must contain inspectorSearch input');
         assert(html.includes('id="stockSelector"'), 'index.html must contain stockSelector');
         assert(html.includes('stockForecastChart'), 'index.html must contain chart canvas');
+        assert(html.includes('id="radar"'), 'index.html must contain scalping radar section');
+        assert(html.includes('id="worthBuyingCard"'), 'index.html must contain worthBuyingCard');
+        assert(html.includes('id="simOverallEarnings"'), 'index.html must contain overall earnings simulator');
+        assert(html.includes('id="guideTabs"'), 'index.html must contain step-by-step beginner guide');
     });
 
     await test('frontend/css/style.css exists and defines responsive inspector grid', () => {
