@@ -1,19 +1,5 @@
 [
   {
-    "id": "UHJvc3BlayBTYWhhbSBCQkNBIDIwMjY6IE1hc2loIExheWFrIERpa29sZWtz",
-    "title": "Prospek Saham BBCA 2026: Masih Layak Dikoleksi?",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTEFtdm1WWVBtMlhaNVlIQWZOYVZqS29aV1AyS3p3VDhmMXRtb25qTDVGTGpESTU4bmg4R215bWd0MkF4MF84cGRfN2pUc3dkcGdNVUlXY19ITjBRbEtJcXdVSW1rQzg5QUZPSDVJYzRoNVBjX245c203OVY4bk01dHdwcw?oc=5",
-    "source": "Ajaib",
-    "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "pub_ts": 1795420800000,
-    "time_ago": "23 Nov 2026",
-    "category": "emiten",
-    "sentiment": "neutral",
-    "sentiment_label": "Netral / Konsolidasi",
-    "related_ticker": "BBCA",
-    "related_sector": "Perbankan"
-  },
-  {
     "id": "QXJ1cyBEYW5hIEFzaW5nIE1lbmdhbGlyIGtlIFNhaGFtIEJCQ0EsIEFuYWxp",
     "title": "Arus Dana Asing Mengalir ke Saham BBCA, Analis Ungkap Potensi Kenaikan",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUJLQzhpTGZDSE1sZ0IzSHJlSW9CaE04YzE2WEJIbEh2NFdhNWVEUzZFRlJzR2xQWXJtR3NEV0JpMzlPWDViU2VweFNhUXhtbzNxVXN3emxENDY2REpQZkVnSnNSTkJDZl9nQ2QwRHYxS0I0dV9uQUFWZUM2V0NxWjRTY2phVHlJeC1TMUtsdUJXS1hC?oc=5",
@@ -21,6 +7,20 @@
     "pub_date": "Mon, 16 Nov 2026 08:00:00 GMT",
     "pub_ts": 1794816000000,
     "time_ago": "16 Nov 2026",
+    "category": "emiten",
+    "sentiment": "bullish",
+    "sentiment_label": "Sentimen Positif (Bullish)",
+    "related_ticker": "BBCA",
+    "related_sector": "Perbankan"
+  },
+  {
+    "id": "RGl2aWRlbiBCQ0EgKEJCQ0EpIE1ha2luIFJ1dGluLCBTYWhhbSBNZW5nYXJh",
+    "title": "Dividen BCA (BBCA) Makin Rutin, Saham Mengarah ke Level Ini",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3MyMXJFYUtNZW1rRGdGTFFkX1FiQnBOU1pJM0NOeGRqNTkxVmdTRTMwVlA1SlJ2QW5UQVg1UVZCLXFnUFdxX1BBMjh0SFcyN0NSRjBqV3UySXNkY1NlQ256NW5zU3loTExaS2dXMkk4MEV5T2FuQThWWkxwV0FmcS14MmZOVndnQ0tILUpld04zdnJt?oc=5",
+    "source": "investor.id",
+    "pub_date": "Sun, 23 Aug 2026 07:00:00 GMT",
+    "pub_ts": 1787468400000,
+    "time_ago": "23 Agu 2026",
     "category": "emiten",
     "sentiment": "bullish",
     "sentiment_label": "Sentimen Positif (Bullish)",
@@ -56,17 +56,17 @@
     "related_sector": "Perbankan"
   },
   {
-    "id": "SGFyZ2EgU2FoYW0gQmFuayBLb3Jla3NpLCBUYXBpIERpdmlkZW5ueWEgTWVu",
-    "title": "Harga Saham Bank Koreksi, Tapi Dividennya Menggiurkan, Cek yang Paling Cuan!",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rOXUwM3ZsVV9kMGVzcWdwanlDeVZXWlVFRlhKSER1ZjRacVhSRkc4Uk11U2c1UXJxWGdmRHB6NHUtU0loQXN5ZjVPb2JxUkRzVk9FS2Q3dU5SWnlTaHBzbE40QTFKUQ?oc=5",
+    "id": "RGFuYSBBc2luZyBNYXN1ayBScCAzODcgTWlsaWFyIGtlIEJCQ0EsIEJ1eWJh",
+    "title": "Dana Asing Masuk Rp 387 Miliar ke BBCA, Buyback dan Dividen Jadi Penopang Sentimen",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tbjhvbF9iMUhxYUJIblpHTVdlVXpoclZGWHNnSnFBSWZPUjA4V3RYNUpUM0FVYmRFajlJQ1VBYk5JcTY2WldxZi02SFV2VC13a3pCYkxIUWRTMUNkM2VDZW5aMGlJUQ?oc=5",
     "source": "TradingView",
-    "pub_date": "Fri, 08 May 2026 07:00:00 GMT",
-    "pub_ts": 1778223600000,
-    "time_ago": "8 Mei 2026",
+    "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+    "pub_ts": 1781161200000,
+    "time_ago": "11 Jun 2026",
     "category": "emiten",
     "sentiment": "bullish",
     "sentiment_label": "Sentimen Positif (Bullish)",
-    "related_ticker": "BANK",
+    "related_ticker": "BBCA",
     "related_sector": "Perbankan"
   },
   {
