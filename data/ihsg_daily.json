@@ -3,30 +3,30 @@
   "symbol": "^JKSE",
   "name": "Indeks Harga Saham Gabungan (IHSG)",
   "sektor": "Indeks Komposit BEI",
-  "live_close": 5246.38,
+  "live_close": 5194.49,
   "prev_close": 5312.35,
-  "change_pts": -65.97,
-  "pct_change_today": -1.24,
+  "change_pts": -117.86,
+  "pct_change_today": -2.22,
   "day_high": 5277.77,
-  "day_low": 5240.66,
+  "day_low": 5190,
   "fifty_two_week_high": 9174.47,
   "fifty_two_week_low": 4824.36,
   "multi_data": {
     "Kode": "IHSG",
     "Sektor": "Indeks Komposit BEI",
-    "Close_Terakhir": 5246.38,
-    "H+1": 5252.76,
-    "H+7": 5290.11,
-    "H+14": 5328.39,
-    "H+21": 5356.47,
-    "H+30": 5372.13,
-    "H+31": 5372.29,
+    "Close_Terakhir": 5194.49,
+    "H+1": 5200.8,
+    "H+7": 5237.79,
+    "H+14": 5275.7,
+    "H+21": 5303.49,
+    "H+30": 5319,
+    "H+31": 5319.16,
     "Potensi_H+1(%)": 0.12,
     "Potensi_H+7(%)": 0.83,
     "Potensi_H+31(%)": 2.4,
     "Sinyal_Swing": "KONSOLIDASI / HOLD",
-    "Target_Price": 5372.29,
-    "Stop_Loss": 5062.76,
+    "Target_Price": 5319.16,
+    "Stop_Loss": 5012.68,
     "RRR": 0.69,
     "MAPE_H+31(%)": 4.15,
     "Grade": "A (Indeks Acuan)"
@@ -34,28 +34,28 @@
   "scalp_data": {
     "Kode": "IHSG",
     "Sektor": "Indeks Komposit BEI",
-    "Last_Close": 5246.38,
-    "+5m": 5249,
-    "+15m": 5254.25,
-    "+30m": 5259.5,
-    "+60m": 5267.37,
+    "Last_Close": 5194.49,
+    "+5m": 5197.09,
+    "+15m": 5202.28,
+    "+30m": 5207.48,
+    "+60m": 5215.27,
     "Net_Gain_60m(%)": 0.4,
     "Volume_Status": "NORMAL",
     "Sinyal_Scalp": "HOLD",
-    "TP_Scalp": 5277.86,
-    "SL_Scalp": 5230.64,
+    "TP_Scalp": 5225.66,
+    "SL_Scalp": 5178.91,
     "MAPE_60m(%)": 0.85
   },
   "confluence_score": 65,
   "indicators": {
-    "rsi_14": 44.1,
-    "rsi_5m": 44.1,
+    "rsi_14": 41.39,
+    "rsi_5m": 41.39,
     "rsi_status": "Zona Akumulasi Sehat",
     "macd_status": "Bullish Momentum",
     "trend_ema": "Downtrend di bawah EMA 20",
     "vwap_status": "Indeks Acuan Pasar (BEI)",
     "volume_surge": false,
-    "vol_ratio": 1
+    "vol_ratio": 0.66
   },
   "worth_buying": {
     "verdict": "PANTAU / TUNGGU",
@@ -63,13 +63,13 @@
     "score": 69,
     "summary": "Kondisi netral. Pantau konfirmasi volume atau tunggu harga masuk area entry yang lebih aman.",
     "rsi_guide": {
-      "value": 44.1,
+      "value": 41.4,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
     },
     "rsi_5m_guide": {
-      "value": 44.1,
+      "value": 41.4,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
@@ -84,13 +84,13 @@
       {
         "id": "rsi",
         "status": "pass",
-        "label": "RSI (14): 44.1",
+        "label": "RSI (14): 41.4",
         "detail": "Berada di zona akumulasi aman (30–58). Harga belum mahal dan ruang naik masih luas."
       },
       {
         "id": "volume",
         "status": "warn",
-        "label": "Volume 1.00x Rata-rata",
+        "label": "Volume 0.66x Rata-rata",
         "detail": "Volume masih normal. Tunggu dorongan volume >1.25x untuk breakout lebih meyakinkan."
       },
       {
@@ -112,25 +112,25 @@
         "suitable": true,
         "label": "Layak Scalp",
         "entry_zone": [
-          5204.41,
-          5246.38
+          5152.93,
+          5194.49
         ],
-        "tp": 5327.17,
-        "sl": 5198.64,
+        "tp": 5274.49,
+        "sl": 5147.22,
         "net_gain_pct": 1.13,
         "rrr": 1.69,
-        "reason": "Harga di atas VWAP dengan RSI 5m 44.1 & Net TP +1.13%"
+        "reason": "Harga di atas VWAP dengan RSI 5m 41.4 & Net TP +1.13%"
       },
       "weekly": {
         "horizon": "Mingguan (Swing H+7)",
         "suitable": false,
         "label": "Layak Swing",
         "entry_zone": [
-          5204.41,
-          5246.38
+          5152.93,
+          5194.49
         ],
-        "tp": 5523.39,
-        "sl": 5095.28,
+        "tp": 5468.76,
+        "sl": 5044.89,
         "net_gain_pct": 4.86,
         "rrr": 1.83,
         "reason": "Target H+7 +1.17% dengan RRR 1:1.83"
@@ -140,11 +140,11 @@
         "suitable": false,
         "label": "Waspada / Netral",
         "entry_zone": [
-          5204.41,
-          5246.38
+          5152.93,
+          5194.49
         ],
-        "tp": 5416.36,
-        "sl": 5019.74,
+        "tp": 5362.79,
+        "sl": 4970.09,
         "net_gain_pct": 2.83,
         "rrr": 0.75,
         "reason": "Proyeksi H+31 +3.24% menuju area resisten"
@@ -982,232 +982,232 @@
       "date": "2026-12-11",
       "open": 5272.48,
       "high": 5277.77,
-      "low": 5240.66,
-      "close": 5246.38,
-      "volume": 0,
-      "ema_20": 5314.14,
-      "ema_50": 5518.35,
-      "rsi_14": 44.1,
-      "macd": -12.59,
-      "macd_signal": -19.71,
-      "vol_ratio": 0
+      "low": 5190,
+      "close": 5194.49,
+      "volume": 167693100,
+      "ema_20": 5309.2,
+      "ema_50": 5516.32,
+      "rsi_14": 41.39,
+      "macd": -16.73,
+      "macd_signal": -20.54,
+      "vol_ratio": 0.66
     }
   ],
   "forecast_trajectory": [
     {
       "day_index": 1,
       "date": "2026-12-12",
-      "projected_price": 5252.76,
+      "projected_price": 5200.8,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
       "date": "2026-12-13",
-      "projected_price": 5259.12,
+      "projected_price": 5207.1,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
       "date": "2026-12-14",
-      "projected_price": 5265.45,
+      "projected_price": 5213.37,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
       "date": "2026-12-15",
-      "projected_price": 5271.73,
+      "projected_price": 5219.59,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
       "date": "2026-12-16",
-      "projected_price": 5277.94,
+      "projected_price": 5225.74,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
       "date": "2026-12-17",
-      "projected_price": 5284.07,
+      "projected_price": 5231.81,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
       "date": "2026-12-18",
-      "projected_price": 5290.11,
+      "projected_price": 5237.79,
       "is_target": true,
       "label": "H+7"
     },
     {
       "day_index": 8,
       "date": "2026-12-19",
-      "projected_price": 5296.03,
+      "projected_price": 5243.65,
       "is_target": false,
       "label": "H+8"
     },
     {
       "day_index": 9,
       "date": "2026-12-20",
-      "projected_price": 5301.83,
+      "projected_price": 5249.39,
       "is_target": false,
       "label": "H+9"
     },
     {
       "day_index": 10,
       "date": "2026-12-21",
-      "projected_price": 5307.48,
+      "projected_price": 5254.99,
       "is_target": false,
       "label": "H+10"
     },
     {
       "day_index": 11,
       "date": "2026-12-22",
-      "projected_price": 5312.98,
+      "projected_price": 5260.44,
       "is_target": false,
       "label": "H+11"
     },
     {
       "day_index": 12,
       "date": "2026-12-23",
-      "projected_price": 5318.31,
+      "projected_price": 5265.71,
       "is_target": false,
       "label": "H+12"
     },
     {
       "day_index": 13,
       "date": "2026-12-24",
-      "projected_price": 5323.45,
+      "projected_price": 5270.8,
       "is_target": false,
       "label": "H+13"
     },
     {
       "day_index": 14,
       "date": "2026-12-25",
-      "projected_price": 5328.39,
+      "projected_price": 5275.7,
       "is_target": true,
       "label": "H+14"
     },
     {
       "day_index": 15,
       "date": "2026-12-26",
-      "projected_price": 5333.13,
+      "projected_price": 5280.38,
       "is_target": false,
       "label": "H+15"
     },
     {
       "day_index": 16,
       "date": "2026-12-27",
-      "projected_price": 5337.64,
+      "projected_price": 5284.85,
       "is_target": false,
       "label": "H+16"
     },
     {
       "day_index": 17,
       "date": "2026-12-28",
-      "projected_price": 5341.92,
+      "projected_price": 5289.08,
       "is_target": false,
       "label": "H+17"
     },
     {
       "day_index": 18,
       "date": "2026-12-29",
-      "projected_price": 5345.95,
+      "projected_price": 5293.08,
       "is_target": false,
       "label": "H+18"
     },
     {
       "day_index": 19,
       "date": "2026-12-30",
-      "projected_price": 5349.72,
+      "projected_price": 5296.81,
       "is_target": false,
       "label": "H+19"
     },
     {
       "day_index": 20,
       "date": "2026-12-31",
-      "projected_price": 5353.23,
+      "projected_price": 5300.29,
       "is_target": false,
       "label": "H+20"
     },
     {
       "day_index": 21,
       "date": "2027-01-01",
-      "projected_price": 5356.47,
+      "projected_price": 5303.49,
       "is_target": true,
       "label": "H+21"
     },
     {
       "day_index": 22,
       "date": "2027-01-02",
-      "projected_price": 5359.42,
+      "projected_price": 5306.42,
       "is_target": false,
       "label": "H+22"
     },
     {
       "day_index": 23,
       "date": "2027-01-03",
-      "projected_price": 5362.09,
+      "projected_price": 5309.06,
       "is_target": false,
       "label": "H+23"
     },
     {
       "day_index": 24,
       "date": "2027-01-04",
-      "projected_price": 5364.45,
+      "projected_price": 5311.4,
       "is_target": false,
       "label": "H+24"
     },
     {
       "day_index": 25,
       "date": "2027-01-05",
-      "projected_price": 5366.52,
+      "projected_price": 5313.44,
       "is_target": false,
       "label": "H+25"
     },
     {
       "day_index": 26,
       "date": "2027-01-06",
-      "projected_price": 5368.27,
+      "projected_price": 5315.18,
       "is_target": false,
       "label": "H+26"
     },
     {
       "day_index": 27,
       "date": "2027-01-07",
-      "projected_price": 5369.71,
+      "projected_price": 5316.61,
       "is_target": false,
       "label": "H+27"
     },
     {
       "day_index": 28,
       "date": "2027-01-08",
-      "projected_price": 5370.84,
+      "projected_price": 5317.72,
       "is_target": false,
       "label": "H+28"
     },
     {
       "day_index": 29,
       "date": "2027-01-09",
-      "projected_price": 5371.64,
+      "projected_price": 5318.52,
       "is_target": false,
       "label": "H+29"
     },
     {
       "day_index": 30,
       "date": "2027-01-10",
-      "projected_price": 5372.13,
+      "projected_price": 5319,
       "is_target": true,
       "label": "H+30"
     },
     {
       "day_index": 31,
       "date": "2027-01-11",
-      "projected_price": 5372.29,
+      "projected_price": 5319.16,
       "is_target": true,
       "label": "H+31"
     }
@@ -1216,49 +1216,49 @@
     {
       "day_index": 1,
       "date": "2026-12-12",
-      "projected_price": 5252.76,
+      "projected_price": 5200.8,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
       "date": "2026-12-13",
-      "projected_price": 5259.12,
+      "projected_price": 5207.1,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
       "date": "2026-12-14",
-      "projected_price": 5265.45,
+      "projected_price": 5213.37,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
       "date": "2026-12-15",
-      "projected_price": 5271.73,
+      "projected_price": 5219.59,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
       "date": "2026-12-16",
-      "projected_price": 5277.94,
+      "projected_price": 5225.74,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
       "date": "2026-12-17",
-      "projected_price": 5284.07,
+      "projected_price": 5231.81,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
       "date": "2026-12-18",
-      "projected_price": 5290.11,
+      "projected_price": 5237.79,
       "is_target": true,
       "label": "H+7"
     }
@@ -1266,22 +1266,22 @@
   "forecast_scalp": [
     {
       "label": "+5m",
-      "price": 5254.29
+      "price": 5202.33
     },
     {
       "label": "+15m",
-      "price": 5264.85
+      "price": 5212.77
     },
     {
       "label": "+30m",
-      "price": 5278.03
+      "price": 5225.83
     },
     {
       "label": "+60m",
-      "price": 5290.34
+      "price": 5238.02
     }
   ],
   "is_live": true,
-  "as_of": "11/12/2026, 09.50.49 WIB",
-  "updated_at": "2026-12-11T02:50:49.376Z"
+  "as_of": "12/12/2026, 09.45.37 WIB",
+  "updated_at": "2026-12-12T02:45:37.301Z"
 }
