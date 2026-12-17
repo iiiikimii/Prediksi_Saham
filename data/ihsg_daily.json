@@ -3,30 +3,30 @@
   "symbol": "^JKSE",
   "name": "Indeks Harga Saham Gabungan (IHSG)",
   "sektor": "Indeks Komposit BEI",
-  "live_close": 5076.01,
-  "prev_close": 5170.5,
-  "change_pts": -94.49,
-  "pct_change_today": -1.83,
-  "day_high": 5122.46,
-  "day_low": 5057.18,
+  "live_close": 5061.28,
+  "prev_close": 5076,
+  "change_pts": -14.72,
+  "pct_change_today": -0.29,
+  "day_high": 5100.19,
+  "day_low": 5036.22,
   "fifty_two_week_high": 9174.47,
   "fifty_two_week_low": 4824.36,
   "multi_data": {
     "Kode": "IHSG",
     "Sektor": "Indeks Komposit BEI",
-    "Close_Terakhir": 5076.01,
-    "H+1": 5082.18,
-    "H+7": 5118.32,
-    "H+14": 5155.36,
-    "H+21": 5182.52,
-    "H+30": 5197.67,
-    "H+31": 5197.83,
+    "Close_Terakhir": 5061.28,
+    "H+1": 5067.43,
+    "H+7": 5103.47,
+    "H+14": 5140.4,
+    "H+21": 5167.49,
+    "H+30": 5182.59,
+    "H+31": 5182.75,
     "Potensi_H+1(%)": 0.12,
     "Potensi_H+7(%)": 0.83,
     "Potensi_H+31(%)": 2.4,
     "Sinyal_Swing": "KONSOLIDASI / HOLD",
-    "Target_Price": 5197.83,
-    "Stop_Loss": 4898.35,
+    "Target_Price": 5182.75,
+    "Stop_Loss": 4884.14,
     "RRR": 0.69,
     "MAPE_H+31(%)": 4.15,
     "Grade": "A (Indeks Acuan)"
@@ -34,28 +34,28 @@
   "scalp_data": {
     "Kode": "IHSG",
     "Sektor": "Indeks Komposit BEI",
-    "Last_Close": 5076.01,
-    "+5m": 5078.55,
-    "+15m": 5083.62,
-    "+30m": 5088.7,
-    "+60m": 5096.31,
+    "Last_Close": 5061.28,
+    "+5m": 5063.81,
+    "+15m": 5068.87,
+    "+30m": 5073.93,
+    "+60m": 5081.53,
     "Net_Gain_60m(%)": 0.4,
     "Volume_Status": "NORMAL",
     "Sinyal_Scalp": "HOLD",
-    "TP_Scalp": 5106.47,
-    "SL_Scalp": 5060.78,
+    "TP_Scalp": 5091.65,
+    "SL_Scalp": 5046.1,
     "MAPE_60m(%)": 0.85
   },
   "confluence_score": 65,
   "indicators": {
-    "rsi_14": 37.69,
-    "rsi_5m": 37.69,
+    "rsi_14": 34.82,
+    "rsi_5m": 34.82,
     "rsi_status": "Zona Akumulasi Sehat",
     "macd_status": "Bearish / Melambat",
     "trend_ema": "Downtrend di bawah EMA 20",
     "vwap_status": "Indeks Acuan Pasar (BEI)",
     "volume_surge": false,
-    "vol_ratio": 0.93
+    "vol_ratio": 1
   },
   "worth_buying": {
     "verdict": "PANTAU / TUNGGU",
@@ -63,13 +63,13 @@
     "score": 69,
     "summary": "Kondisi netral. Pantau konfirmasi volume atau tunggu harga masuk area entry yang lebih aman.",
     "rsi_guide": {
-      "value": 37.7,
+      "value": 34.8,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
     },
     "rsi_5m_guide": {
-      "value": 37.7,
+      "value": 34.8,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
@@ -84,13 +84,13 @@
       {
         "id": "rsi",
         "status": "pass",
-        "label": "RSI (14): 37.7",
+        "label": "RSI (14): 34.8",
         "detail": "Berada di zona akumulasi aman (30–58). Harga belum mahal dan ruang naik masih luas."
       },
       {
         "id": "volume",
         "status": "warn",
-        "label": "Volume 0.93x Rata-rata",
+        "label": "Volume 1.00x Rata-rata",
         "detail": "Volume masih normal. Tunggu dorongan volume >1.25x untuk breakout lebih meyakinkan."
       },
       {
@@ -102,7 +102,7 @@
       {
         "id": "rrr",
         "status": "fail",
-        "label": "Risk/Reward 1 : 0.88",
+        "label": "Risk/Reward 1 : 1.11",
         "detail": "Jarak risiko Stop Loss terlalu lebar dibanding potensi profit (<1.3x)."
       }
     ],
@@ -112,74 +112,46 @@
         "suitable": true,
         "label": "Layak Scalp",
         "entry_zone": [
-          5035.4,
-          5076.01
+          5029.6,
+          5061.28
         ],
-        "tp": 5154.18,
-        "sl": 5029.82,
+        "tp": 5139.22,
+        "sl": 5015.22,
         "net_gain_pct": 1.13,
         "rrr": 1.69,
-        "reason": "Harga di atas VWAP dengan RSI 5m 37.7 & Net TP +1.13%"
+        "reason": "Harga di atas VWAP dengan RSI 5m 34.8 & Net TP +1.13%"
       },
       "weekly": {
         "horizon": "Mingguan (Swing H+7)",
-        "suitable": false,
+        "suitable": true,
         "label": "Layak Swing",
         "entry_zone": [
-          5035.4,
-          5076.01
+          5029.6,
+          5061.28
         ],
-        "tp": 5344.02,
+        "tp": 5328.52,
         "sl": 4979.3,
         "net_gain_pct": 4.86,
-        "rrr": 2.77,
-        "reason": "Target H+7 +0.76% dengan RRR 1:2.77"
+        "rrr": 3.26,
+        "reason": "Target H+7 +1.25% dengan RRR 1:3.26"
       },
       "monthly": {
         "horizon": "Bulanan (Position H+31)",
         "suitable": false,
         "label": "Waspada / Netral",
         "entry_zone": [
-          5035.4,
-          5076.01
+          5029.6,
+          5061.28
         ],
-        "tp": 5228.29,
+        "tp": 5236.65,
         "sl": 4903.86,
-        "net_gain_pct": 2.59,
-        "rrr": 0.88,
-        "reason": "Proyeksi H+31 +2.12% menuju area resisten"
+        "net_gain_pct": 3.05,
+        "rrr": 1.11,
+        "reason": "Proyeksi H+31 +3.46% menuju area resisten"
       }
     }
   },
   "history": [
-    {
-      "date": "2026-09-23",
-      "open": 6297.96,
-      "high": 6380.17,
-      "low": 6253.74,
-      "close": 6374.91,
-      "volume": 273797800,
-      "ema_20": null,
-      "ema_50": null,
-      "rsi_14": 50,
-      "macd": 0,
-      "macd_signal": 0,
-      "vol_ratio": 1
-    },
-    {
-      "date": "2026-09-24",
-      "open": 6364.98,
-      "high": 6368.57,
-      "low": 6287.46,
-      "close": 6298.61,
-      "volume": 230443500,
-      "ema_20": null,
-      "ema_50": null,
-      "rsi_14": 50,
-      "macd": 0,
-      "macd_signal": 0,
-      "vol_ratio": 1
-    },
     {
       "date": "2026-09-25",
       "open": 6315.53,
@@ -287,7 +259,7 @@
       "volume": 464436200,
       "ema_20": null,
       "ema_50": null,
-      "rsi_14": 35.78,
+      "rsi_14": 50,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -301,7 +273,7 @@
       "volume": 362957600,
       "ema_20": null,
       "ema_50": null,
-      "rsi_14": 33.82,
+      "rsi_14": 32.03,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -315,7 +287,7 @@
       "volume": 561006600,
       "ema_20": null,
       "ema_50": null,
-      "rsi_14": 29.47,
+      "rsi_14": 28.06,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -329,7 +301,7 @@
       "volume": 350813700,
       "ema_20": null,
       "ema_50": null,
-      "rsi_14": 34.39,
+      "rsi_14": 32.91,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -343,7 +315,7 @@
       "volume": 559257300,
       "ema_20": null,
       "ema_50": null,
-      "rsi_14": 28.91,
+      "rsi_14": 27.81,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -355,9 +327,9 @@
       "low": 5828.68,
       "close": 5925.98,
       "volume": 314688200,
-      "ema_20": 6187.52,
+      "ema_20": null,
       "ema_50": null,
-      "rsi_14": 28.6,
+      "rsi_14": 27.52,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1
@@ -369,12 +341,12 @@
       "low": 5906.74,
       "close": 5943.02,
       "volume": 270876900,
-      "ema_20": 6164.23,
+      "ema_20": 6162.83,
       "ema_50": null,
-      "rsi_14": 29.98,
+      "rsi_14": 28.88,
       "macd": 0,
       "macd_signal": 0,
-      "vol_ratio": 0.74
+      "vol_ratio": 1
     },
     {
       "date": "2026-10-15",
@@ -383,9 +355,9 @@
       "low": 5804.21,
       "close": 5863.78,
       "volume": 297365600,
-      "ema_20": 6135.62,
+      "ema_20": 6134.35,
       "ema_50": null,
-      "rsi_14": 27.33,
+      "rsi_14": 26.39,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 0.8
@@ -397,9 +369,9 @@
       "low": 5185.1,
       "close": 5185.1,
       "volume": 650917300,
-      "ema_20": 6045.09,
+      "ema_20": 6043.94,
       "ema_50": null,
-      "rsi_14": 15.05,
+      "rsi_14": 14.7,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1.74
@@ -411,9 +383,9 @@
       "low": 4907.37,
       "close": 4996.61,
       "volume": 279060000,
-      "ema_20": 5945.24,
+      "ema_20": 5944.2,
       "ema_50": null,
-      "rsi_14": 13.27,
+      "rsi_14": 12.98,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 0.71
@@ -425,9 +397,9 @@
       "low": 4980.16,
       "close": 5278.89,
       "volume": 534990700,
-      "ema_20": 5881.78,
+      "ema_20": 5880.83,
       "ema_50": null,
-      "rsi_14": 27.18,
+      "rsi_14": 26.79,
       "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 1.36
@@ -439,10 +411,10 @@
       "low": 5185.36,
       "close": 5328.36,
       "volume": 292010300,
-      "ema_20": 5829.07,
+      "ema_20": 5828.22,
       "ema_50": null,
-      "rsi_14": 29.32,
-      "macd": -375.56,
+      "rsi_14": 28.92,
+      "macd": 0,
       "macd_signal": 0,
       "vol_ratio": 0.72
     },
@@ -453,10 +425,10 @@
       "low": 5185.53,
       "close": 5387.9,
       "volume": 356924900,
-      "ema_20": 5787.05,
+      "ema_20": 5786.28,
       "ema_50": null,
-      "rsi_14": 31.91,
-      "macd": -367.67,
+      "rsi_14": 31.51,
+      "macd": -373.38,
       "macd_signal": 0,
       "vol_ratio": 0.88
     },
@@ -467,10 +439,10 @@
       "low": 5366.29,
       "close": 5439.26,
       "volume": 397036500,
-      "ema_20": 5753.93,
+      "ema_20": 5753.23,
       "ema_50": null,
-      "rsi_14": 34.16,
-      "macd": -353.2,
+      "rsi_14": 33.74,
+      "macd": -358.51,
       "macd_signal": 0,
       "vol_ratio": 0.96
     },
@@ -481,10 +453,10 @@
       "low": 5349.75,
       "close": 5373.09,
       "volume": 280027100,
-      "ema_20": 5717.66,
+      "ema_20": 5717.03,
       "ema_50": null,
-      "rsi_14": 32.66,
-      "macd": -343.12,
+      "rsi_14": 32.28,
+      "macd": -348.05,
       "macd_signal": 0,
       "vol_ratio": 0.66
     },
@@ -495,10 +467,10 @@
       "low": 5182.37,
       "close": 5266.13,
       "volume": 331730400,
-      "ema_20": 5674.66,
+      "ema_20": 5674.09,
       "ema_50": null,
-      "rsi_14": 30.35,
-      "macd": -339.85,
+      "rsi_14": 30.02,
+      "macd": -344.43,
       "macd_signal": 0,
       "vol_ratio": 0.79
     },
@@ -509,10 +481,10 @@
       "low": 5167.33,
       "close": 5282.31,
       "volume": 301071800,
-      "ema_20": 5637.29,
+      "ema_20": 5636.77,
       "ema_50": null,
-      "rsi_14": 31.15,
-      "macd": -332.12,
+      "rsi_14": 30.81,
+      "macd": -336.37,
       "macd_signal": 0,
       "vol_ratio": 0.72
     },
@@ -523,10 +495,10 @@
       "low": 5098.06,
       "close": 5098.06,
       "volume": 214228100,
-      "ema_20": 5585.94,
+      "ema_20": 5585.47,
       "ema_50": null,
-      "rsi_14": 27.33,
-      "macd": -336.97,
+      "rsi_14": 27.06,
+      "macd": -340.92,
       "macd_signal": 0,
       "vol_ratio": 0.51
     },
@@ -537,10 +509,10 @@
       "low": 4979.34,
       "close": 5057.05,
       "volume": 347383100,
-      "ema_20": 5535.57,
+      "ema_20": 5535.14,
       "ema_50": null,
-      "rsi_14": 26.55,
-      "macd": -340.21,
+      "rsi_14": 26.29,
+      "macd": -343.88,
       "macd_signal": 0,
       "vol_ratio": 0.83
     },
@@ -551,11 +523,11 @@
       "low": 4981.52,
       "close": 5096.83,
       "volume": 280274500,
-      "ema_20": 5493.78,
+      "ema_20": 5493.4,
       "ema_50": null,
-      "rsi_14": 28.67,
-      "macd": -335.69,
-      "macd_signal": -347.16,
+      "rsi_14": 28.41,
+      "macd": -339.1,
+      "macd_signal": 0,
       "vol_ratio": 0.74
     },
     {
@@ -565,11 +537,11 @@
       "low": 4895.6,
       "close": 4904.29,
       "volume": 223026600,
-      "ema_20": 5437.64,
+      "ema_20": 5437.29,
       "ema_50": null,
-      "rsi_14": 24.91,
-      "macd": -343.69,
-      "macd_signal": -346.46,
+      "rsi_14": 24.71,
+      "macd": -346.85,
+      "macd_signal": -347.94,
       "vol_ratio": 0.6
     },
     {
@@ -579,11 +551,11 @@
       "low": 4824.36,
       "close": 4919.77,
       "volume": 246115400,
-      "ema_20": 5388.32,
+      "ema_20": 5388,
       "ema_50": null,
-      "rsi_14": 25.76,
-      "macd": -344.8,
-      "macd_signal": -346.13,
+      "rsi_14": 25.55,
+      "macd": -347.74,
+      "macd_signal": -347.9,
       "vol_ratio": 0.68
     },
     {
@@ -593,11 +565,11 @@
       "low": 4995.46,
       "close": 5030.26,
       "volume": 210305400,
-      "ema_20": 5354.22,
+      "ema_20": 5353.93,
       "ema_50": null,
-      "rsi_14": 31.65,
-      "macd": -332.93,
-      "macd_signal": -343.49,
+      "rsi_14": 31.43,
+      "macd": -335.65,
+      "macd_signal": -345.45,
       "vol_ratio": 0.59
     },
     {
@@ -607,11 +579,11 @@
       "low": 4925.1,
       "close": 5050.43,
       "volume": 406963800,
-      "ema_20": 5325.29,
+      "ema_20": 5325.03,
       "ema_50": null,
-      "rsi_14": 32.71,
-      "macd": -318.23,
-      "macd_signal": -338.44,
+      "rsi_14": 32.48,
+      "macd": -320.75,
+      "macd_signal": -340.51,
       "vol_ratio": 1.21
     },
     {
@@ -621,11 +593,11 @@
       "low": 5027.96,
       "close": 5073.77,
       "volume": 195948100,
-      "ema_20": 5301.33,
+      "ema_20": 5301.1,
       "ema_50": null,
-      "rsi_14": 33.97,
-      "macd": -301.22,
-      "macd_signal": -331,
+      "rsi_14": 33.74,
+      "macd": -303.56,
+      "macd_signal": -333.12,
       "vol_ratio": 0.58
     },
     {
@@ -635,11 +607,11 @@
       "low": 5075.64,
       "close": 5125.73,
       "volume": 187265600,
-      "ema_20": 5284.61,
+      "ema_20": 5284.4,
       "ema_50": null,
-      "rsi_14": 36.82,
-      "macd": -280.32,
-      "macd_signal": -320.86,
+      "rsi_14": 36.58,
+      "macd": -282.49,
+      "macd_signal": -322.99,
       "vol_ratio": 0.58
     },
     {
@@ -649,11 +621,11 @@
       "low": 5086.02,
       "close": 5115.04,
       "volume": 306423600,
-      "ema_20": 5268.46,
+      "ema_20": 5268.27,
       "ema_50": null,
-      "rsi_14": 36.47,
-      "macd": -261.6,
-      "macd_signal": -309.01,
+      "rsi_14": 36.24,
+      "macd": -263.61,
+      "macd_signal": -311.12,
       "vol_ratio": 0.97
     },
     {
@@ -663,11 +635,11 @@
       "low": 5114.8,
       "close": 5250.9,
       "volume": 388000500,
-      "ema_20": 5266.79,
+      "ema_20": 5266.61,
       "ema_50": null,
-      "rsi_14": 43.76,
-      "macd": -233.11,
-      "macd_signal": -293.83,
+      "rsi_14": 43.52,
+      "macd": -234.98,
+      "macd_signal": -295.89,
       "vol_ratio": 1.22
     },
     {
@@ -677,11 +649,11 @@
       "low": 5215.15,
       "close": 5344.41,
       "volume": 289592000,
-      "ema_20": 5274.18,
+      "ema_20": 5274.02,
       "ema_50": null,
-      "rsi_14": 48.16,
-      "macd": -200.68,
-      "macd_signal": -275.2,
+      "rsi_14": 47.93,
+      "macd": -202.41,
+      "macd_signal": -277.19,
       "vol_ratio": 0.9
     },
     {
@@ -691,11 +663,11 @@
       "low": 5272.47,
       "close": 5320.98,
       "volume": 419464900,
-      "ema_20": 5278.64,
+      "ema_20": 5278.5,
       "ema_50": null,
-      "rsi_14": 47.17,
-      "macd": -174.85,
-      "macd_signal": -255.13,
+      "rsi_14": 46.94,
+      "macd": -176.45,
+      "macd_signal": -257.04,
       "vol_ratio": 1.38
     },
     {
@@ -705,11 +677,11 @@
       "low": 5292.95,
       "close": 5304.75,
       "volume": 285978200,
-      "ema_20": 5281.12,
+      "ema_20": 5281,
       "ema_50": null,
-      "rsi_14": 46.45,
-      "macd": -153.92,
-      "macd_signal": -234.89,
+      "rsi_14": 46.23,
+      "macd": -155.4,
+      "macd_signal": -236.72,
       "vol_ratio": 0.92
     },
     {
@@ -719,11 +691,11 @@
       "low": 5240.69,
       "close": 5247.88,
       "volume": 246260300,
-      "ema_20": 5277.96,
+      "ema_20": 5277.84,
       "ema_50": null,
-      "rsi_14": 43.93,
-      "macd": -140.3,
-      "macd_signal": -215.97,
+      "rsi_14": 43.73,
+      "macd": -141.67,
+      "macd_signal": -217.71,
       "vol_ratio": 0.83
     },
     {
@@ -733,11 +705,11 @@
       "low": 5152.41,
       "close": 5194.14,
       "volume": 213547500,
-      "ema_20": 5269.97,
+      "ema_20": 5269.87,
       "ema_50": null,
-      "rsi_14": 41.63,
-      "macd": -132.32,
-      "macd_signal": -199.24,
+      "rsi_14": 41.45,
+      "macd": -133.59,
+      "macd_signal": -200.88,
       "vol_ratio": 0.72
     },
     {
@@ -747,11 +719,11 @@
       "low": 5094.89,
       "close": 5146.33,
       "volume": 189984700,
-      "ema_20": 5258.2,
+      "ema_20": 5258.1,
       "ema_50": null,
-      "rsi_14": 39.64,
-      "macd": -128.37,
-      "macd_signal": -185.07,
+      "rsi_14": 39.47,
+      "macd": -129.55,
+      "macd_signal": -186.62,
       "vol_ratio": 0.66
     },
     {
@@ -761,11 +733,11 @@
       "low": 5062.09,
       "close": 5215.85,
       "volume": 335168900,
-      "ema_20": 5254.17,
+      "ema_20": 5254.08,
       "ema_50": null,
-      "rsi_14": 43.84,
-      "macd": -118.27,
-      "macd_signal": -171.71,
+      "rsi_14": 43.67,
+      "macd": -119.36,
+      "macd_signal": -173.17,
       "vol_ratio": 1.2
     },
     {
@@ -775,11 +747,11 @@
       "low": 5198.64,
       "close": 5241.59,
       "volume": 284620500,
-      "ema_20": 5252.97,
-      "ema_50": 5616.66,
-      "rsi_14": 45.36,
-      "macd": -106.95,
-      "macd_signal": -158.76,
+      "ema_20": 5252.89,
+      "ema_50": null,
+      "rsi_14": 45.19,
+      "macd": -107.97,
+      "macd_signal": -160.13,
       "vol_ratio": 1.01
     },
     {
@@ -789,11 +761,11 @@
       "low": 5165.67,
       "close": 5197.61,
       "volume": 224558600,
-      "ema_20": 5247.7,
-      "ema_50": 5600.22,
-      "rsi_14": 43.21,
-      "macd": -100.38,
-      "macd_signal": -147.08,
+      "ema_20": 5247.63,
+      "ema_50": 5591.87,
+      "rsi_14": 43.06,
+      "macd": -101.32,
+      "macd_signal": -148.36,
       "vol_ratio": 0.81
     },
     {
@@ -803,11 +775,11 @@
       "low": 5214.57,
       "close": 5242.17,
       "volume": 208412600,
-      "ema_20": 5247.17,
-      "ema_50": 5586.18,
-      "rsi_14": 46,
-      "macd": -90.53,
-      "macd_signal": -135.77,
+      "ema_20": 5247.11,
+      "ema_50": 5578.16,
+      "rsi_14": 45.84,
+      "macd": -91.4,
+      "macd_signal": -136.97,
       "vol_ratio": 0.76
     },
     {
@@ -817,11 +789,11 @@
       "low": 5245.87,
       "close": 5338.46,
       "volume": 289630000,
-      "ema_20": 5255.86,
-      "ema_50": 5576.47,
-      "rsi_14": 51.54,
-      "macd": -74.1,
-      "macd_signal": -123.43,
+      "ema_20": 5255.81,
+      "ema_50": 5568.76,
+      "rsi_14": 51.38,
+      "macd": -74.9,
+      "macd_signal": -124.56,
       "vol_ratio": 1.06
     },
     {
@@ -831,11 +803,11 @@
       "low": 5349.26,
       "close": 5394.3,
       "volume": 356964500,
-      "ema_20": 5269.05,
-      "ema_50": 5569.32,
-      "rsi_14": 54.45,
-      "macd": -55.92,
-      "macd_signal": -109.93,
+      "ema_20": 5269,
+      "ema_50": 5561.92,
+      "rsi_14": 54.3,
+      "macd": -56.67,
+      "macd_signal": -110.98,
       "vol_ratio": 1.31
     },
     {
@@ -845,11 +817,11 @@
       "low": 5377.68,
       "close": 5476.18,
       "volume": 238470100,
-      "ema_20": 5288.78,
-      "ema_50": 5565.67,
-      "rsi_14": 58.41,
-      "macd": -34.52,
-      "macd_signal": -94.85,
+      "ema_20": 5288.73,
+      "ema_50": 5558.56,
+      "rsi_14": 58.26,
+      "macd": -35.21,
+      "macd_signal": -95.83,
       "vol_ratio": 0.87
     },
     {
@@ -859,11 +831,11 @@
       "low": 5401.19,
       "close": 5434.58,
       "volume": 280827800,
-      "ema_20": 5302.66,
-      "ema_50": 5560.53,
-      "rsi_14": 55.76,
-      "macd": -20.67,
-      "macd_signal": -80.01,
+      "ema_20": 5302.62,
+      "ema_50": 5553.69,
+      "rsi_14": 55.63,
+      "macd": -21.31,
+      "macd_signal": -80.92,
       "vol_ratio": 1.02
     },
     {
@@ -873,11 +845,11 @@
       "low": 5397.35,
       "close": 5413.14,
       "volume": 222658500,
-      "ema_20": 5313.18,
-      "ema_50": 5554.75,
-      "rsi_14": 54.39,
-      "macd": -11.3,
-      "macd_signal": -66.27,
+      "ema_20": 5313.14,
+      "ema_50": 5548.18,
+      "rsi_14": 54.26,
+      "macd": -11.89,
+      "macd_signal": -67.12,
       "vol_ratio": 0.8
     },
     {
@@ -887,11 +859,11 @@
       "low": 5382.12,
       "close": 5410.69,
       "volume": 168210000,
-      "ema_20": 5322.47,
-      "ema_50": 5549.1,
-      "rsi_14": 54.23,
-      "macd": -4.02,
-      "macd_signal": -53.82,
+      "ema_20": 5322.43,
+      "ema_50": 5542.79,
+      "rsi_14": 54.1,
+      "macd": -4.57,
+      "macd_signal": -54.61,
       "vol_ratio": 0.6
     },
     {
@@ -901,11 +873,11 @@
       "low": 5337.27,
       "close": 5358,
       "volume": 309757400,
-      "ema_20": 5325.85,
-      "ema_50": 5541.61,
-      "rsi_14": 50.69,
-      "macd": -2.48,
-      "macd_signal": -43.55,
+      "ema_20": 5325.82,
+      "ema_50": 5535.54,
+      "rsi_14": 50.58,
+      "macd": -2.99,
+      "macd_signal": -44.28,
       "vol_ratio": 1.16
     },
     {
@@ -915,11 +887,11 @@
       "low": 5328.1,
       "close": 5352.62,
       "volume": 153582700,
-      "ema_20": 5328.4,
-      "ema_50": 5534.2,
-      "rsi_14": 50.33,
-      "macd": -1.67,
-      "macd_signal": -35.18,
+      "ema_20": 5328.37,
+      "ema_50": 5528.37,
+      "rsi_14": 50.22,
+      "macd": -2.14,
+      "macd_signal": -35.85,
       "vol_ratio": 0.56
     },
     {
@@ -929,11 +901,11 @@
       "low": 5251.77,
       "close": 5262.6,
       "volume": 200108700,
-      "ema_20": 5322.14,
-      "ema_50": 5523.55,
-      "rsi_14": 44.61,
-      "macd": -8.2,
-      "macd_signal": -29.78,
+      "ema_20": 5322.11,
+      "ema_50": 5517.95,
+      "rsi_14": 44.52,
+      "macd": -8.63,
+      "macd_signal": -30.41,
       "vol_ratio": 0.74
     },
     {
@@ -943,11 +915,11 @@
       "low": 5237.88,
       "close": 5312.35,
       "volume": 142293500,
-      "ema_20": 5321.2,
-      "ema_50": 5515.26,
-      "rsi_14": 48.12,
-      "macd": -9.25,
-      "macd_signal": -25.67,
+      "ema_20": 5321.18,
+      "ema_50": 5509.88,
+      "rsi_14": 48.03,
+      "macd": -9.65,
+      "macd_signal": -26.26,
       "vol_ratio": 0.54
     },
     {
@@ -957,11 +929,11 @@
       "low": 5190,
       "close": 5194.49,
       "volume": 167693100,
-      "ema_20": 5309.14,
-      "ema_50": 5502.68,
-      "rsi_14": 41.42,
-      "macd": -19.37,
-      "macd_signal": -24.41,
+      "ema_20": 5309.11,
+      "ema_50": 5497.52,
+      "rsi_14": 41.35,
+      "macd": -19.75,
+      "macd_signal": -24.96,
       "vol_ratio": 0.66
     },
     {
@@ -971,11 +943,11 @@
       "low": 5170.5,
       "close": 5170.5,
       "volume": 166999400,
-      "ema_20": 5295.93,
-      "ema_50": 5489.66,
-      "rsi_14": 40.19,
-      "macd": -28.99,
-      "macd_signal": -25.33,
+      "ema_20": 5295.91,
+      "ema_50": 5484.69,
+      "rsi_14": 40.13,
+      "macd": -29.34,
+      "macd_signal": -25.83,
       "vol_ratio": 0.68
     },
     {
@@ -985,229 +957,257 @@
       "low": 5029.6,
       "close": 5120.5,
       "volume": 218145700,
-      "ema_20": 5279.22,
-      "ema_50": 5475.18,
-      "rsi_14": 37.69,
-      "macd": -40.19,
-      "macd_signal": -28.3,
+      "ema_20": 5279.21,
+      "ema_50": 5470.41,
+      "rsi_14": 37.63,
+      "macd": -40.51,
+      "macd_signal": -28.77,
       "vol_ratio": 0.93
+    },
+    {
+      "date": "2026-12-16",
+      "open": 5106.04,
+      "high": 5122.46,
+      "low": 5057.18,
+      "close": 5076,
+      "volume": 160484600,
+      "ema_20": 5259.85,
+      "ema_50": 5454.94,
+      "rsi_14": 35.51,
+      "macd": -52.35,
+      "macd_signal": -33.49,
+      "vol_ratio": 0.7
+    },
+    {
+      "date": "2026-12-17",
+      "open": 5088.52,
+      "high": 5100.19,
+      "low": 5036.22,
+      "close": 5061.28,
+      "volume": 0,
+      "ema_20": 5240.94,
+      "ema_50": 5439.51,
+      "rsi_14": 34.82,
+      "macd": -62.21,
+      "macd_signal": -39.23,
+      "vol_ratio": 0
     }
   ],
   "forecast_trajectory": [
     {
       "day_index": 1,
-      "date": "2026-12-16",
-      "projected_price": 5082.18,
+      "date": "2026-12-18",
+      "projected_price": 5067.43,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
-      "date": "2026-12-17",
-      "projected_price": 5088.33,
+      "date": "2026-12-19",
+      "projected_price": 5073.57,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
-      "date": "2026-12-18",
-      "projected_price": 5094.46,
+      "date": "2026-12-20",
+      "projected_price": 5079.67,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
-      "date": "2026-12-19",
-      "projected_price": 5100.53,
+      "date": "2026-12-21",
+      "projected_price": 5085.73,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
-      "date": "2026-12-20",
-      "projected_price": 5106.54,
+      "date": "2026-12-22",
+      "projected_price": 5091.73,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
-      "date": "2026-12-21",
-      "projected_price": 5112.48,
+      "date": "2026-12-23",
+      "projected_price": 5097.64,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
-      "date": "2026-12-22",
-      "projected_price": 5118.32,
+      "date": "2026-12-24",
+      "projected_price": 5103.47,
       "is_target": true,
       "label": "H+7"
     },
     {
       "day_index": 8,
-      "date": "2026-12-23",
-      "projected_price": 5124.05,
+      "date": "2026-12-25",
+      "projected_price": 5109.18,
       "is_target": false,
       "label": "H+8"
     },
     {
       "day_index": 9,
-      "date": "2026-12-24",
-      "projected_price": 5129.66,
+      "date": "2026-12-26",
+      "projected_price": 5114.77,
       "is_target": false,
       "label": "H+9"
     },
     {
       "day_index": 10,
-      "date": "2026-12-25",
-      "projected_price": 5135.13,
+      "date": "2026-12-27",
+      "projected_price": 5120.23,
       "is_target": false,
       "label": "H+10"
     },
     {
       "day_index": 11,
-      "date": "2026-12-26",
-      "projected_price": 5140.45,
+      "date": "2026-12-28",
+      "projected_price": 5125.53,
       "is_target": false,
       "label": "H+11"
     },
     {
       "day_index": 12,
-      "date": "2026-12-27",
-      "projected_price": 5145.6,
+      "date": "2026-12-29",
+      "projected_price": 5130.67,
       "is_target": false,
       "label": "H+12"
     },
     {
       "day_index": 13,
-      "date": "2026-12-28",
-      "projected_price": 5150.58,
+      "date": "2026-12-30",
+      "projected_price": 5135.63,
       "is_target": false,
       "label": "H+13"
     },
     {
       "day_index": 14,
-      "date": "2026-12-29",
-      "projected_price": 5155.36,
+      "date": "2026-12-31",
+      "projected_price": 5140.4,
       "is_target": true,
       "label": "H+14"
     },
     {
       "day_index": 15,
-      "date": "2026-12-30",
-      "projected_price": 5159.94,
+      "date": "2027-01-01",
+      "projected_price": 5144.97,
       "is_target": false,
       "label": "H+15"
     },
     {
       "day_index": 16,
-      "date": "2026-12-31",
-      "projected_price": 5164.3,
+      "date": "2027-01-02",
+      "projected_price": 5149.32,
       "is_target": false,
       "label": "H+16"
     },
     {
       "day_index": 17,
-      "date": "2027-01-01",
-      "projected_price": 5168.44,
+      "date": "2027-01-03",
+      "projected_price": 5153.45,
       "is_target": false,
       "label": "H+17"
     },
     {
       "day_index": 18,
-      "date": "2027-01-02",
-      "projected_price": 5172.34,
+      "date": "2027-01-04",
+      "projected_price": 5157.34,
       "is_target": false,
       "label": "H+18"
     },
     {
       "day_index": 19,
-      "date": "2027-01-03",
-      "projected_price": 5176,
+      "date": "2027-01-05",
+      "projected_price": 5160.98,
       "is_target": false,
       "label": "H+19"
     },
     {
       "day_index": 20,
-      "date": "2027-01-04",
-      "projected_price": 5179.39,
+      "date": "2027-01-06",
+      "projected_price": 5164.36,
       "is_target": false,
       "label": "H+20"
     },
     {
       "day_index": 21,
-      "date": "2027-01-05",
-      "projected_price": 5182.52,
+      "date": "2027-01-07",
+      "projected_price": 5167.49,
       "is_target": true,
       "label": "H+21"
     },
     {
       "day_index": 22,
-      "date": "2027-01-06",
-      "projected_price": 5185.38,
+      "date": "2027-01-08",
+      "projected_price": 5170.34,
       "is_target": false,
       "label": "H+22"
     },
     {
       "day_index": 23,
-      "date": "2027-01-07",
-      "projected_price": 5187.96,
+      "date": "2027-01-09",
+      "projected_price": 5172.91,
       "is_target": false,
       "label": "H+23"
     },
     {
       "day_index": 24,
-      "date": "2027-01-08",
-      "projected_price": 5190.25,
+      "date": "2027-01-10",
+      "projected_price": 5175.19,
       "is_target": false,
       "label": "H+24"
     },
     {
       "day_index": 25,
-      "date": "2027-01-09",
-      "projected_price": 5192.24,
+      "date": "2027-01-11",
+      "projected_price": 5177.18,
       "is_target": false,
       "label": "H+25"
     },
     {
       "day_index": 26,
-      "date": "2027-01-10",
-      "projected_price": 5193.94,
+      "date": "2027-01-12",
+      "projected_price": 5178.87,
       "is_target": false,
       "label": "H+26"
     },
     {
       "day_index": 27,
-      "date": "2027-01-11",
-      "projected_price": 5195.34,
+      "date": "2027-01-13",
+      "projected_price": 5180.26,
       "is_target": false,
       "label": "H+27"
     },
     {
       "day_index": 28,
-      "date": "2027-01-12",
-      "projected_price": 5196.43,
+      "date": "2027-01-14",
+      "projected_price": 5181.35,
       "is_target": false,
       "label": "H+28"
     },
     {
       "day_index": 29,
-      "date": "2027-01-13",
-      "projected_price": 5197.2,
+      "date": "2027-01-15",
+      "projected_price": 5182.13,
       "is_target": false,
       "label": "H+29"
     },
     {
       "day_index": 30,
-      "date": "2027-01-14",
-      "projected_price": 5197.67,
+      "date": "2027-01-16",
+      "projected_price": 5182.59,
       "is_target": true,
       "label": "H+30"
     },
     {
       "day_index": 31,
-      "date": "2027-01-15",
-      "projected_price": 5197.83,
+      "date": "2027-01-17",
+      "projected_price": 5182.75,
       "is_target": true,
       "label": "H+31"
     }
@@ -1215,50 +1215,50 @@
   "forecast_weekly": [
     {
       "day_index": 1,
-      "date": "2026-12-16",
-      "projected_price": 5082.18,
+      "date": "2026-12-18",
+      "projected_price": 5067.43,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
-      "date": "2026-12-17",
-      "projected_price": 5088.33,
+      "date": "2026-12-19",
+      "projected_price": 5073.57,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
-      "date": "2026-12-18",
-      "projected_price": 5094.46,
+      "date": "2026-12-20",
+      "projected_price": 5079.67,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
-      "date": "2026-12-19",
-      "projected_price": 5100.53,
+      "date": "2026-12-21",
+      "projected_price": 5085.73,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
-      "date": "2026-12-20",
-      "projected_price": 5106.54,
+      "date": "2026-12-22",
+      "projected_price": 5091.73,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
-      "date": "2026-12-21",
-      "projected_price": 5112.48,
+      "date": "2026-12-23",
+      "projected_price": 5097.64,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
-      "date": "2026-12-22",
-      "projected_price": 5118.32,
+      "date": "2026-12-24",
+      "projected_price": 5103.47,
       "is_target": true,
       "label": "H+7"
     }
@@ -1266,22 +1266,22 @@
   "forecast_scalp": [
     {
       "label": "+5m",
-      "price": 5083.67
+      "price": 5071.28
     },
     {
       "label": "+15m",
-      "price": 5093.88
+      "price": 5084.62
     },
     {
       "label": "+30m",
-      "price": 5106.64
+      "price": 5101.29
     },
     {
       "label": "+60m",
-      "price": 5118.55
+      "price": 5116.85
     }
   ],
   "is_live": true,
-  "as_of": "17/12/2026, 02.35.13 WIB",
-  "updated_at": "2026-12-16T19:35:13.126Z"
+  "as_of": "17/12/2026, 22.59.06 WIB",
+  "updated_at": "2026-12-17T15:59:06.178Z"
 }
