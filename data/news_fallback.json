@@ -1,5 +1,19 @@
 [
   {
+    "id": "VGFyZ2V0IElIU0cgMjAyNuKAkzIwMjcgRGlwYW5na2FzLCBDZWsgU2FoYW0gSmE",
+    "title": "Target IHSG 2026–2027 Dipangkas, Cek Saham Jagoan Samuel Sekuritas",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2JTN0N1bFVZUTNmeExCOXR0dkJUbjU4UEd4TER2UlNFTXktbVJfZlpTQUhGWWk5QjcxVkNHR1R3QTJuN0w0UkxnVkduMWxtRXdmamZOdldFcS1pbTR3MTRyMXNLTTY1Mk1ZMUp5a1FnTEdmeEgzTC1CS1dVNzlVV0hueUdRajlYNlAwZTlfVFFJR3RTV2NxY1NFWUxLU25RTFVvZ29rWVE5Smp1bmdmZFFrbmZody1f?oc=5",
+    "source": "Bisnis.com - Market",
+    "pub_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "pub_ts": 1796630400000,
+    "time_ago": "7 Des 2026",
+    "category": "emiten",
+    "sentiment": "neutral",
+    "sentiment_label": "Netral / Konsolidasi",
+    "related_ticker": "IHSG",
+    "related_sector": "Perbankan"
+  },
+  {
     "id": "TGFiYSBCQkNBIFJwNTAsNCBUcmlsaXVuIHBlciBPa3RvYmVyLCBJbmkgUmVr",
     "title": "Laba BBCA Rp50,4 Triliun per Oktober, Ini Rekomendasi Sahamnya",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUZxdTlFQm1Tbng1cUhHbUdraU9PeWNpNFpLVFdGWlpVekNNYUNqYVNON0w2aDRZNVByVmZjSzdFTWVUTVBsUkJ3MkZ6XzlGcGQzNlBVMWgzdldySWttUjFWMVVGMURpT29SaEpGbzEtS3BZbXgxeklIZnhCZjhCNURCa3NxbXI4VlVlemh5NGZlbm1NN3dPRk5GTEZtVkc0cVMtalVqMXFjQUZf?oc=5",
@@ -56,20 +70,6 @@
     "related_sector": "Perbankan"
   },
   {
-    "id": "SW52ZXN0b3IgQXNpbmcgU2FsYWggTWVuaWxhaSwgOTElIEFuYWxpcyBSZWtv",
-    "title": "Investor Asing Salah Menilai, 91% Analis Rekomendasikan Buy BBCA - Market",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN054Q3hhUEE3NGlVcUg0UmtzMFgzYVpxOVFITmRUNlB0QU9Ybk14eS1WcFpzc3AzanRsMFB2LUpjOTJ4ampQTlQ2eHliTG1pMTFlYkNPb0xMZ2RYeldhVEd4QkVxa1RhUm1fcWswZ0hCenhCZENWdDZkdUJweXJ4eGR5U1JobkswWmlJNWxGaURwd0RscERBbU1pcFc5VUsxWmotckZxRjYxS3poMWlsNTFDOVQ?oc=5",
-    "source": "Bloomberg Technoz",
-    "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT",
-    "pub_ts": 1792566000000,
-    "time_ago": "21 Okt 2026",
-    "category": "idx",
-    "sentiment": "bullish",
-    "sentiment_label": "Sentimen Positif (Bullish)",
-    "related_ticker": "BBCA",
-    "related_sector": "Perbankan"
-  },
-  {
     "id": "U2FoYW0gQkJDQSBUdXJ1biBUYWphbSwgU2FhdG55YSBCZWxpPw",
     "title": "Saham BBCA Turun Tajam, Saatnya Beli?",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWJjcDVWcWpRRkZpbmM0dzdITl9xTGg5emFtQjFzQ1RLZUMtMzVpMDU3MHlwYndrOXJvX3hyZHdLUTMxWUlPVDVQWnNDdlNUZnBnd3QtSkZGd3hIMS1ub2NCWjlzYWhHMUNySTJpTFhiM1FlVmxseU02bkFNdUIwbGVGUGdNc1pyMF9TS3o3WmHSAZYBQVVfeXFMT0ZQaUlSeWhadUs5VW9LOXZnVVIzSFA0OV8yX1NZa3M0X09ESHljWGZUWC05NVU2SUhZblpOZmhUQy1HQi1VX0tTb1VFMlZ3SUdTLVpQRGZCSkZseFhMTXNocFZzTFV3cFdrQUZtaER0N0p3SFBJNmtmZlVKMjhzaVF1azlweHpZcnV0MndrVVZnLUdmcnFn?oc=5",
@@ -80,6 +80,20 @@
     "category": "emiten",
     "sentiment": "neutral",
     "sentiment_label": "Netral / Konsolidasi",
+    "related_ticker": "BBCA",
+    "related_sector": "Perbankan"
+  },
+  {
+    "id": "S2luZXJqYSBUZXJnb2xvbmcgU29saWQsIFRhcGkgS2VuYXBhIFNhaGFtIEJC",
+    "title": "Kinerja Tergolong Solid, Tapi Kenapa Saham BBCA Masih Terus Tertekan?",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcjZCd0dsNERHSXhnTi1FSG5wVHF4ZUVNMFdFcFk3dUN4UjF0dTBWUHZmZ3UtMFptcEpSRU5YalN4VWpHM1ZRSXpIaWZuQjNYZWJIYjY3MDI2VGxiVVJEdlBOVmxndTBpeHlDcGV5UGRZVTlrTnhMZVBjWmI3TmJoQl8tRktfV3dmd1pkVjNZb1FKbXNPMmlyTmlHQTAwNGFWZl9NYVRn0gGeAUFVX3lxTE05bGwzYkNKaXZTbDUxV1ZnNlluOHRBTG5ScUdIZUFuVFNBb3Q5N1d1SElRRDV6OVctZ3JsQl9GQzhHbDA0UkNhME9feV9DVXJUUHVCbHU0NEtuMDRjVzBmOVcxNmh2ZGQ2MlF6bHRSWnFiU2FaM1d5eWhjYXZMV3dmOHNrR0FrRU1lY09BQ0NlTHQza19Zc0dscTYycUN3?oc=5",
+    "source": "kontan.co.id",
+    "pub_date": "Mon, 20 Apr 2026 07:00:00 GMT",
+    "pub_ts": 1776668400000,
+    "time_ago": "20 Apr 2026",
+    "category": "emiten",
+    "sentiment": "bearish",
+    "sentiment_label": "Waspada Koreksi (Bearish)",
     "related_ticker": "BBCA",
     "related_sector": "Perbankan"
   },
