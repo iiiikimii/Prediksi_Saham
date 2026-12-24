@@ -4,9 +4,9 @@
   "name": "Indeks Harga Saham Gabungan (IHSG)",
   "sektor": "Indeks Komposit BEI",
   "live_close": 5189.2,
-  "prev_close": 5191.83,
-  "change_pts": -2.63,
-  "pct_change_today": -0.05,
+  "prev_close": 5186.45,
+  "change_pts": 2.75,
+  "pct_change_today": 0.05,
   "day_high": 5241.21,
   "day_low": 5189.2,
   "fifty_two_week_high": 9174.47,
@@ -48,14 +48,14 @@
   },
   "confluence_score": 50,
   "indicators": {
-    "rsi_14": 44.92,
-    "rsi_5m": 44.92,
+    "rsi_14": 44.98,
+    "rsi_5m": 44.98,
     "rsi_status": "Zona Akumulasi Sehat",
     "macd_status": "Bearish / Melambat",
     "trend_ema": "Downtrend di bawah EMA 20",
     "vwap_status": "Indeks Acuan Pasar (BEI)",
     "volume_surge": false,
-    "vol_ratio": 1
+    "vol_ratio": 0.68
   },
   "worth_buying": {
     "verdict": "PANTAU / TUNGGU",
@@ -63,13 +63,13 @@
     "score": 69,
     "summary": "Kondisi netral. Pantau konfirmasi volume atau tunggu harga masuk area entry yang lebih aman.",
     "rsi_guide": {
-      "value": 44.9,
+      "value": 45,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
     },
     "rsi_5m_guide": {
-      "value": 44.9,
+      "value": 45,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
@@ -84,13 +84,13 @@
       {
         "id": "rsi",
         "status": "pass",
-        "label": "RSI (14): 44.9",
+        "label": "RSI (14): 45.0",
         "detail": "Berada di zona akumulasi aman (30–58). Harga belum mahal dan ruang naik masih luas."
       },
       {
         "id": "volume",
         "status": "warn",
-        "label": "Volume 1.00x Rata-rata",
+        "label": "Volume 0.68x Rata-rata",
         "detail": "Volume masih normal. Tunggu dorongan volume >1.25x untuk breakout lebih meyakinkan."
       },
       {
@@ -119,7 +119,7 @@
         "sl": 5141.98,
         "net_gain_pct": 1.13,
         "rrr": 1.69,
-        "reason": "Harga di atas VWAP dengan RSI 5m 44.9 & Net TP +1.13%"
+        "reason": "Harga di atas VWAP dengan RSI 5m 45.0 & Net TP +1.13%"
       },
       "weekly": {
         "horizon": "Mingguan (Swing H+7)",
@@ -152,20 +152,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-09-30",
-      "open": 6118.05,
-      "high": 6187.05,
-      "low": 6071.14,
-      "close": 6071.14,
-      "volume": 267762500,
-      "ema_20": null,
-      "ema_50": null,
-      "rsi_14": 50,
-      "macd": 0,
-      "macd_signal": 0,
-      "vol_ratio": 1
-    },
     {
       "date": "2026-10-01",
       "open": 6062.89,
@@ -979,18 +965,32 @@
       "vol_ratio": 0.6
     },
     {
+      "date": "2026-12-22",
+      "open": 5193.07,
+      "high": 5198.16,
+      "low": 5148.06,
+      "close": 5186.45,
+      "volume": 144921100,
+      "ema_20": 5228.44,
+      "ema_50": 5384.4,
+      "rsi_14": 44.75,
+      "macd": -53.04,
+      "macd_signal": -47.59,
+      "vol_ratio": 0.69
+    },
+    {
       "date": "2026-12-23",
       "open": 5197.61,
       "high": 5241.21,
       "low": 5189.21,
       "close": 5189.21,
-      "volume": 0,
-      "ema_20": 5228.7,
-      "ema_50": 5384.51,
-      "rsi_14": 44.92,
-      "macd": -52.82,
-      "macd_signal": -47.54,
-      "vol_ratio": 0
+      "volume": 139364400,
+      "ema_20": 5224.7,
+      "ema_50": 5376.75,
+      "rsi_14": 44.98,
+      "macd": -49.98,
+      "macd_signal": -48.07,
+      "vol_ratio": 0.68
     }
   ],
   "forecast_trajectory": [
@@ -1282,6 +1282,6 @@
     }
   ],
   "is_live": true,
-  "as_of": "23/12/2026, 23.50.12 WIB",
-  "updated_at": "2026-12-23T16:50:12.988Z"
+  "as_of": "24/12/2026, 23.45.02 WIB",
+  "updated_at": "2026-12-24T16:45:02.650Z"
 }

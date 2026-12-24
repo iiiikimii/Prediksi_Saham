@@ -84,20 +84,6 @@
     "related_sector": "Perbankan"
   },
   {
-    "id": "S2luZXJqYSBUZXJnb2xvbmcgU29saWQsIFRhcGkgS2VuYXBhIFNhaGFtIEJC",
-    "title": "Kinerja Tergolong Solid, Tapi Kenapa Saham BBCA Masih Terus Tertekan?",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcjZCd0dsNERHSXhnTi1FSG5wVHF4ZUVNMFdFcFk3dUN4UjF0dTBWUHZmZ3UtMFptcEpSRU5YalN4VWpHM1ZRSXpIaWZuQjNYZWJIYjY3MDI2VGxiVVJEdlBOVmxndTBpeHlDcGV5UGRZVTlrTnhMZVBjWmI3TmJoQl8tRktfV3dmd1pkVjNZb1FKbXNPMmlyTmlHQTAwNGFWZl9NYVRn0gGeAUFVX3lxTE05bGwzYkNKaXZTbDUxV1ZnNlluOHRBTG5ScUdIZUFuVFNBb3Q5N1d1SElRRDV6OVctZ3JsQl9GQzhHbDA0UkNhME9feV9DVXJUUHVCbHU0NEtuMDRjVzBmOVcxNmh2ZGQ2MlF6bHRSWnFiU2FaM1d5eWhjYXZMV3dmOHNrR0FrRU1lY09BQ0NlTHQza19Zc0dscTYycUN3?oc=5",
-    "source": "kontan.co.id",
-    "pub_date": "Mon, 20 Apr 2026 07:00:00 GMT",
-    "pub_ts": 1776668400000,
-    "time_ago": "20 Apr 2026",
-    "category": "emiten",
-    "sentiment": "bearish",
-    "sentiment_label": "Waspada Koreksi (Bearish)",
-    "related_ticker": "BBCA",
-    "related_sector": "Perbankan"
-  },
-  {
     "id": "TGFiYSBCQ0EgRGlwcm95ZWtzaWthbiBUdW1idWggcGFkYSAyMDI2LCBTaW1h",
     "title": "Laba BCA Diproyeksikan Tumbuh pada 2026, Simak Rekomendasi Saham BBCA",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHRGZVVwckQ1a3JJOXVYRkhKN3NQaTVxOS1scVh3THNwOHF4NXlCWmFHclB0d1NFLU1BYk5kWlJmV3FkWnVSYW1iOHBWeXY3UVE2eC1oYjVWVlFCUW5ORnpOVDYyWnRlRkxIS051VzRJZDhOci1PODlFX3VsVU5EQlhYcG52V25MQkNnWHRmWmQ0WHJFVlNfZ2txdlBJRmRXX3Z2bDlIYnhUOGdFRUs4R2xRTjNvVUYxSUZR?oc=5",
@@ -105,6 +91,20 @@
     "pub_date": "Mon, 09 Mar 2026 07:00:00 GMT",
     "pub_ts": 1773039600000,
     "time_ago": "9 Mar 2026",
+    "category": "emiten",
+    "sentiment": "bullish",
+    "sentiment_label": "Sentimen Positif (Bullish)",
+    "related_ticker": "BBCA",
+    "related_sector": "Perbankan"
+  },
+  {
+    "id": "UHJvc3BlayBTYWhhbSBCQkNBIDIwMjY6IEFuYWxpcyBLb21wYWsgUmVrb21l",
+    "title": "Prospek Saham BBCA 2026: Analis Kompak Rekomendasi Beli, Kenapa?",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaDMyakZ1cWNGcGtpX1hTZUJlZlhYZjYxQmtlQzN4VEptZDdIYTZGN2p0eURpbVpCSXdrV2VFWTB6YzNYSjU2MmtoT3RLM1NxLXl5cEdEWXZFejAyZEtvZVV2OXdoM1AtSTNHbVpVSEY4V2ZkOW52ZmtsWm1pYlJiWWFVTTUxRXlkS1dqQTFQb3ZpVlFJb3QxRWo3R3Ewd9IBlgFBVV95cUxQQ05WbW5MeThUV0dWTU0tRE1qTTNSbTFNeWxHSVNpNzBLZmFZaHR3SVFWRlBpQ3h6cHhJY2h3bTgzakYwNlUzNEFjdmdfX1BzUmlDak9aSGZ4Q25HdjJZNzE0TVY4bEh3cDdVXzR5WmFQckxKYXFhcmJaOTRvdjV1OEowOWJIUlUwRnpXLWp0VE9VTmYzMlE?oc=5",
+    "source": "kontan.co.id",
+    "pub_date": "Wed, 28 Jan 2026 08:00:00 GMT",
+    "pub_ts": 1769587200000,
+    "time_ago": "28 Jan 2026",
     "category": "emiten",
     "sentiment": "bullish",
     "sentiment_label": "Sentimen Positif (Bullish)",
