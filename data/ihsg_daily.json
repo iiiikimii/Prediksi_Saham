@@ -4,9 +4,9 @@
   "name": "Indeks Harga Saham Gabungan (IHSG)",
   "sektor": "Indeks Komposit BEI",
   "live_close": 5151.49,
-  "prev_close": 5173.86,
-  "change_pts": -22.37,
-  "pct_change_today": -0.43,
+  "prev_close": 5120.6,
+  "change_pts": 30.89,
+  "pct_change_today": 0.6,
   "day_high": 5168.96,
   "day_low": 5103.97,
   "fifty_two_week_high": 9174.47,
@@ -48,14 +48,14 @@
   },
   "confluence_score": 50,
   "indicators": {
-    "rsi_14": 40.41,
-    "rsi_5m": 40.41,
+    "rsi_14": 43.33,
+    "rsi_5m": 43.33,
     "rsi_status": "Zona Akumulasi Sehat",
     "macd_status": "Bearish / Melambat",
     "trend_ema": "Downtrend di bawah EMA 20",
     "vwap_status": "Indeks Acuan Pasar (BEI)",
     "volume_surge": false,
-    "vol_ratio": 0.75
+    "vol_ratio": 0.72
   },
   "worth_buying": {
     "verdict": "PANTAU / TUNGGU",
@@ -63,13 +63,13 @@
     "score": 69,
     "summary": "Kondisi netral. Pantau konfirmasi volume atau tunggu harga masuk area entry yang lebih aman.",
     "rsi_guide": {
-      "value": 40.4,
+      "value": 43.3,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
     },
     "rsi_5m_guide": {
-      "value": 40.4,
+      "value": 43.3,
       "zone": "healthy",
       "label": "Zona Akumulasi Sehat",
       "action_hint": "Momentum seimbang dan belum mahal. Ruang kenaikan ke target profit masih lebar — ideal untuk entry bertahap."
@@ -84,13 +84,13 @@
       {
         "id": "rsi",
         "status": "pass",
-        "label": "RSI (14): 40.4",
+        "label": "RSI (14): 43.3",
         "detail": "Berada di zona akumulasi aman (30–58). Harga belum mahal dan ruang naik masih luas."
       },
       {
         "id": "volume",
         "status": "warn",
-        "label": "Volume 0.75x Rata-rata",
+        "label": "Volume 0.72x Rata-rata",
         "detail": "Volume masih normal. Tunggu dorongan volume >1.25x untuk breakout lebih meyakinkan."
       },
       {
@@ -119,7 +119,7 @@
         "sl": 5104.61,
         "net_gain_pct": 1.13,
         "rrr": 1.69,
-        "reason": "Harga di atas VWAP dengan RSI 5m 40.4 & Net TP +1.13%"
+        "reason": "Harga di atas VWAP dengan RSI 5m 43.3 & Net TP +1.13%"
       },
       "weekly": {
         "horizon": "Mingguan (Swing H+7)",
@@ -152,20 +152,6 @@
     }
   },
   "history": [
-    {
-      "date": "2026-10-05",
-      "open": 6055.16,
-      "high": 6119.22,
-      "low": 6019.84,
-      "close": 6118.86,
-      "volume": 393437700,
-      "ema_20": null,
-      "ema_50": null,
-      "rsi_14": 50,
-      "macd": 0,
-      "macd_signal": 0,
-      "vol_ratio": 1
-    },
     {
       "date": "2026-10-06",
       "open": 6139.13,
@@ -991,222 +977,236 @@
       "macd": -51.84,
       "macd_signal": -50.48,
       "vol_ratio": 0.75
+    },
+    {
+      "date": "2026-12-30",
+      "open": 5115.28,
+      "high": 5168.96,
+      "low": 5103.97,
+      "close": 5151.49,
+      "volume": 136553500,
+      "ema_20": 5204.98,
+      "ema_50": 5314.93,
+      "rsi_14": 43.33,
+      "macd": -50.54,
+      "macd_signal": -50.49,
+      "vol_ratio": 0.72
     }
   ],
   "forecast_trajectory": [
     {
       "day_index": 1,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "projected_price": 5157.75,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "projected_price": 5164,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "projected_price": 5170.21,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "projected_price": 5176.38,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "projected_price": 5182.48,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "projected_price": 5188.5,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
-      "date": "2027-01-05",
+      "date": "2027-01-06",
       "projected_price": 5194.43,
       "is_target": true,
       "label": "H+7"
     },
     {
       "day_index": 8,
-      "date": "2027-01-06",
+      "date": "2027-01-07",
       "projected_price": 5200.25,
       "is_target": false,
       "label": "H+8"
     },
     {
       "day_index": 9,
-      "date": "2027-01-07",
+      "date": "2027-01-08",
       "projected_price": 5205.94,
       "is_target": false,
       "label": "H+9"
     },
     {
       "day_index": 10,
-      "date": "2027-01-08",
+      "date": "2027-01-09",
       "projected_price": 5211.49,
       "is_target": false,
       "label": "H+10"
     },
     {
       "day_index": 11,
-      "date": "2027-01-09",
+      "date": "2027-01-10",
       "projected_price": 5216.89,
       "is_target": false,
       "label": "H+11"
     },
     {
       "day_index": 12,
-      "date": "2027-01-10",
+      "date": "2027-01-11",
       "projected_price": 5222.12,
       "is_target": false,
       "label": "H+12"
     },
     {
       "day_index": 13,
-      "date": "2027-01-11",
+      "date": "2027-01-12",
       "projected_price": 5227.17,
       "is_target": false,
       "label": "H+13"
     },
     {
       "day_index": 14,
-      "date": "2027-01-12",
+      "date": "2027-01-13",
       "projected_price": 5232.03,
       "is_target": true,
       "label": "H+14"
     },
     {
       "day_index": 15,
-      "date": "2027-01-13",
+      "date": "2027-01-14",
       "projected_price": 5236.67,
       "is_target": false,
       "label": "H+15"
     },
     {
       "day_index": 16,
-      "date": "2027-01-14",
+      "date": "2027-01-15",
       "projected_price": 5241.1,
       "is_target": false,
       "label": "H+16"
     },
     {
       "day_index": 17,
-      "date": "2027-01-15",
+      "date": "2027-01-16",
       "projected_price": 5245.3,
       "is_target": false,
       "label": "H+17"
     },
     {
       "day_index": 18,
-      "date": "2027-01-16",
+      "date": "2027-01-17",
       "projected_price": 5249.26,
       "is_target": false,
       "label": "H+18"
     },
     {
       "day_index": 19,
-      "date": "2027-01-17",
+      "date": "2027-01-18",
       "projected_price": 5252.97,
       "is_target": false,
       "label": "H+19"
     },
     {
       "day_index": 20,
-      "date": "2027-01-18",
+      "date": "2027-01-19",
       "projected_price": 5256.42,
       "is_target": false,
       "label": "H+20"
     },
     {
       "day_index": 21,
-      "date": "2027-01-19",
+      "date": "2027-01-20",
       "projected_price": 5259.59,
       "is_target": true,
       "label": "H+21"
     },
     {
       "day_index": 22,
-      "date": "2027-01-20",
+      "date": "2027-01-21",
       "projected_price": 5262.49,
       "is_target": false,
       "label": "H+22"
     },
     {
       "day_index": 23,
-      "date": "2027-01-21",
+      "date": "2027-01-22",
       "projected_price": 5265.11,
       "is_target": false,
       "label": "H+23"
     },
     {
       "day_index": 24,
-      "date": "2027-01-22",
+      "date": "2027-01-23",
       "projected_price": 5267.43,
       "is_target": false,
       "label": "H+24"
     },
     {
       "day_index": 25,
-      "date": "2027-01-23",
+      "date": "2027-01-24",
       "projected_price": 5269.46,
       "is_target": false,
       "label": "H+25"
     },
     {
       "day_index": 26,
-      "date": "2027-01-24",
+      "date": "2027-01-25",
       "projected_price": 5271.18,
       "is_target": false,
       "label": "H+26"
     },
     {
       "day_index": 27,
-      "date": "2027-01-25",
+      "date": "2027-01-26",
       "projected_price": 5272.6,
       "is_target": false,
       "label": "H+27"
     },
     {
       "day_index": 28,
-      "date": "2027-01-26",
+      "date": "2027-01-27",
       "projected_price": 5273.7,
       "is_target": false,
       "label": "H+28"
     },
     {
       "day_index": 29,
-      "date": "2027-01-27",
+      "date": "2027-01-28",
       "projected_price": 5274.5,
       "is_target": false,
       "label": "H+29"
     },
     {
       "day_index": 30,
-      "date": "2027-01-28",
+      "date": "2027-01-29",
       "projected_price": 5274.97,
       "is_target": true,
       "label": "H+30"
     },
     {
       "day_index": 31,
-      "date": "2027-01-29",
+      "date": "2027-01-30",
       "projected_price": 5275.13,
       "is_target": true,
       "label": "H+31"
@@ -1215,49 +1215,49 @@
   "forecast_weekly": [
     {
       "day_index": 1,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "projected_price": 5157.75,
       "is_target": true,
       "label": "H+1"
     },
     {
       "day_index": 2,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "projected_price": 5164,
       "is_target": false,
       "label": "H+2"
     },
     {
       "day_index": 3,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "projected_price": 5170.21,
       "is_target": false,
       "label": "H+3"
     },
     {
       "day_index": 4,
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "projected_price": 5176.38,
       "is_target": false,
       "label": "H+4"
     },
     {
       "day_index": 5,
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "projected_price": 5182.48,
       "is_target": false,
       "label": "H+5"
     },
     {
       "day_index": 6,
-      "date": "2027-01-04",
+      "date": "2027-01-05",
       "projected_price": 5188.5,
       "is_target": false,
       "label": "H+6"
     },
     {
       "day_index": 7,
-      "date": "2027-01-05",
+      "date": "2027-01-06",
       "projected_price": 5194.43,
       "is_target": true,
       "label": "H+7"
@@ -1282,6 +1282,6 @@
     }
   ],
   "is_live": true,
-  "as_of": "31/12/2026, 00.14.58 WIB",
-  "updated_at": "2026-12-30T17:14:58.137Z"
+  "as_of": "1/1/2027, 00.27.31 WIB",
+  "updated_at": "2026-12-31T17:27:31.483Z"
 }
